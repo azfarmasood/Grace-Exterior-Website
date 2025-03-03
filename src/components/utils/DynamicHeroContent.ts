@@ -1,4 +1,7 @@
 import { DynamicHeroProps } from "@/components/types/DynamicHero";
+import Image12 from "../../../public/Images/DynamicGalleryProductImages/image (12).jpeg";
+import Image13 from "../../../public/Images/DynamicGalleryProductImages/image (13).jpeg";
+import Image14 from "../../../public/Images/DynamicGalleryProductImages/image (14).jpeg";
 
 export const DynamicHeroContent: DynamicHeroProps[] = [
   {
@@ -7,9 +10,9 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
       title: "Exceptional Roofing Solutions",
       description:
         "At Singh Contracting & Exterior, we provide top-tier roofing services that merge our expertise, quality craftsmanship, and reliability. Your roof does more than shield your home; it ensures your safety and comfort. Understanding this, we offer a variety of roofing services customized to meet your specific requirements.",
-      image1: "/Images/DynamicGalleryProductImages/image12.jpeg",
-      image2: "/Images/DynamicGalleryProductImages/image13.jpeg",
-      image3: "/Images/DynamicGalleryProductImages/image14.jpeg",
+      image1: Image12.src,
+      image2: Image13.src,
+      image3: Image14.src,
       alt: "Singh Contracting & Exterior",
     },
     content2: {
@@ -63,9 +66,9 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
       title: "Premier Exterior Enhancements",
       description:
         "At Singh Contracting & Exterior, we focus on elevating the beauty and strength of your home’s exterior. Our skilled team provides a range of services designed to transform your property into a visually appealing and durable space.",
-      image1: "/Images/DynamicGalleryProductImages/image12.jpeg",
-      image2: "/Images/DynamicGalleryProductImages/image13.jpeg",
-      image3: "/Images/DynamicGalleryProductImages/image14.jpeg",
+      image1: Image12.src,
+      image2: Image13.src,
+      image3: Image14.src,
       alt: "Singh Contracting & Exterior",
     },
     content2: {
