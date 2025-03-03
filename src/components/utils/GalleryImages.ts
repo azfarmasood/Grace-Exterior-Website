@@ -1,53 +1,53 @@
 import { ImageGallerys } from "@/components/types/Gallery";
-import Image1 from "@/public/images/DynamicGalleryProductImages/image (1).jpeg";
-import Image2 from "@/public/images/DynamicGalleryProductImages/image (2).jpeg";
+import Image1 from "../../../public/Images/DynamicGalleryProductImages/image (1).jpeg";
+import Image2 from "../../../public/Images/DynamicGalleryProductImages/image (2).jpeg";
 // import Image3 from "@/public/images/DynamicGalleryProductImages/image (3).jpeg";
-import Image4 from "@/public/images/DynamicGalleryProductImages/image (4).jpeg";
-import Image5 from "@/public/images/DynamicGalleryProductImages/image (5).jpeg";
-import Image6 from "@/public/images/DynamicGalleryProductImages/image (6).jpeg";
-import Image7 from "@/public/images/DynamicGalleryProductImages/image (7).jpeg";
-import Image8 from "@/public/images/DynamicGalleryProductImages/image (8).jpeg";
-import Image9 from "@/public/images/DynamicGalleryProductImages/image (9).jpeg";
-import Image10 from "@/public/images/DynamicGalleryProductImages/image (10).jpeg";
-import Image11 from "@/public/images/DynamicGalleryProductImages/image (11).jpeg";
-import Image12 from "@/public/images/DynamicGalleryProductImages/image (12).jpeg";
+import Image4 from "../../../public/Images/DynamicGalleryProductImages/image (4).jpeg";
+import Image5 from "../../../public/Images/DynamicGalleryProductImages/image (5).jpeg";
+import Image6 from "../../../public/Images/DynamicGalleryProductImages/image (6).jpeg";
+import Image7 from "../../../public/Images/DynamicGalleryProductImages/image (7).jpeg";
+import Image8 from "../../../public/Images/DynamicGalleryProductImages/image (8).jpeg";
+import Image9 from "../../../public/Images/DynamicGalleryProductImages/image (9).jpeg";
+import Image10 from "../../../public/Images/DynamicGalleryProductImages/image (10).jpeg";
+import Image11 from "../../../public/Images/DynamicGalleryProductImages/image (11).jpeg";
+import Image12 from "../../../public/Images/DynamicGalleryProductImages/image (12).jpeg";
 // import Image13 from "@/public/images/DynamicGalleryProductImages/image (13).jpeg";
-import Image14 from "@/public/images/DynamicGalleryProductImages/image (14).jpeg";
-import Image15 from "@/public/images/DynamicGalleryProductImages/image (15).jpeg";
-import Image16 from "@/public/images/DynamicGalleryProductImages/image (16).jpeg";
-import Image17 from "@/public/images/DynamicGalleryProductImages/image (17).jpeg";
-import Image18 from "@/public/images/DynamicGalleryProductImages/image (18).jpeg";
-import Image19 from "@/public/images/DynamicGalleryProductImages/image (19).jpeg";
-import Image20 from "@/public/images/DynamicGalleryProductImages/image (20).jpeg";
-import Image21 from "@/public/images/DynamicGalleryProductImages/image (21).jpeg";
-import Image22 from "@/public/images/DynamicGalleryProductImages/image (22).jpeg";
-import Image23 from "@/public/images/DynamicGalleryProductImages/image (23).jpeg";
-import Image24 from "@/public/images/DynamicGalleryProductImages/image (24).jpeg";
-import Image25 from "@/public/images/DynamicGalleryProductImages/image (25).jpeg";
-import Image26 from "@/public/images/DynamicGalleryProductImages/image (26).jpeg";
-import Image27 from "@/public/images/DynamicGalleryProductImages/image (27).jpeg";
-import Image28 from "@/public/images/DynamicGalleryProductImages/image (28).jpeg";
-import Image29 from "@/public/images/DynamicGalleryProductImages/image (29).jpeg";
-import Image30 from "@/public/images/DynamicGalleryProductImages/image (30).jpeg";
-import Image31 from "@/public/images/DynamicGalleryProductImages/image (31).jpeg";
-import Image32 from "@/public/images/DynamicGalleryProductImages/image (32).jpeg";
-import Image33 from "@/public/images/DynamicGalleryProductImages/image (33).jpeg";
-import Image34 from "@/public/images/DynamicGalleryProductImages/image (34).jpeg";
-import Image35 from "@/public/images/DynamicGalleryProductImages/image (35).jpeg";
-import Image36 from "@/public/images/DynamicGalleryProductImages/image (36).jpeg";
-import Image37 from "@/public/images/DynamicGalleryProductImages/image (37).jpeg";
-import Image38 from "@/public/images/DynamicGalleryProductImages/image (38).jpeg";
-import Image39 from "@/public/images/DynamicGalleryProductImages/image (39).jpeg";
+import Image14 from "../../../public/Images/DynamicGalleryProductImages/image (14).jpeg";
+import Image15 from "../../../public/Images/DynamicGalleryProductImages/image (15).jpeg";
+import Image16 from "../../../public/Images/DynamicGalleryProductImages/image (16).jpeg";
+import Image17 from "../../../public/Images/DynamicGalleryProductImages/image (17).jpeg";
+import Image18 from "../../../public/Images/DynamicGalleryProductImages/image (18).jpeg";
+import Image19 from "../../../public/Images/DynamicGalleryProductImages/image (19).jpeg";
+import Image20 from "../../../public/Images/DynamicGalleryProductImages/image (20).jpeg";
+import Image21 from "../../../public/Images/DynamicGalleryProductImages/image (21).jpeg";
+import Image22 from "../../../public/Images/DynamicGalleryProductImages/image (22).jpeg";
+import Image23 from "../../../public/Images/DynamicGalleryProductImages/image (23).jpeg";
+import Image24 from "../../../public/Images/DynamicGalleryProductImages/image (24).jpeg";
+import Image25 from "../../../public/Images/DynamicGalleryProductImages/image (25).jpeg";
+import Image26 from "../../../public/Images/DynamicGalleryProductImages/image (26).jpeg";
+import Image27 from "../../../public/Images/DynamicGalleryProductImages/image (27).jpeg";
+import Image28 from "../../../public/Images/DynamicGalleryProductImages/image (28).jpeg";
+import Image29 from "../../../public/Images/DynamicGalleryProductImages/image (29).jpeg";
+import Image30 from "../../../public/Images/DynamicGalleryProductImages/image (30).jpeg";
+import Image31 from "../../../public/Images/DynamicGalleryProductImages/image (31).jpeg";
+import Image32 from "../../../public/Images/DynamicGalleryProductImages/image (32).jpeg";
+import Image33 from "../../../public/Images/DynamicGalleryProductImages/image (33).jpeg";
+import Image34 from "../../../public/Images/DynamicGalleryProductImages/image (34).jpeg";
+import Image35 from "../../../public/Images/DynamicGalleryProductImages/image (35).jpeg";
+import Image36 from "../../../public/Images/DynamicGalleryProductImages/image (36).jpeg";
+import Image37 from "../../../public/Images/DynamicGalleryProductImages/image (37).jpeg";
+import Image38 from "../../../public/Images/DynamicGalleryProductImages/image (38).jpeg";
+import Image39 from "../../../public/Images/DynamicGalleryProductImages/image (39).jpeg";
 // import Image40 from "@/public/images/DynamicGalleryProductImages/image (40).jpeg";
-import Image41 from "@/public/images/DynamicGalleryProductImages/image (41).jpeg";
-import Image42 from "@/public/images/DynamicGalleryProductImages/image (42).jpeg";
+import Image41 from "../../../public/Images/DynamicGalleryProductImages/image (41).jpeg";
+import Image42 from "../../../public/Images/DynamicGalleryProductImages/image (42).jpeg";
 // import Image43 from "@/public/images/DynamicGalleryProductImages/image (43).jpeg";
 // import Image44 from "@/public/images/DynamicGalleryProductImages/image (44).jpeg";
-import Image45 from "@/public/images/DynamicGalleryProductImages/image (45).jpeg";
+import Image45 from "../../../public/Images/DynamicGalleryProductImages/image (45).jpeg";
 // import Image46 from "@/public/images/DynamicGalleryProductImages/image (46).jpeg";
 // import Image47 from "@/public/images/DynamicGalleryProductImages/image (47).jpeg";
-import Image48 from "@/public/images/DynamicGalleryProductImages/image (48).jpeg";
-import Image49 from "@/public/images/DynamicGalleryProductImages/image (49).jpeg";
+import Image48 from "../../../public/Images/DynamicGalleryProductImages/image (48).jpeg";
+import Image49 from "../../../public/Images/DynamicGalleryProductImages/image (49).jpeg";
 
 export const images: ImageGallerys[] = [
   {
@@ -173,7 +173,7 @@ export const images: ImageGallerys[] = [
         image: Image15.src,
         alt: "Image 6",
       },
-      
+
       {
         id: 7,
         image: Image16.src,
