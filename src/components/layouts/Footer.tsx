@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Logo from "@/public/images/logo/logo.png";
+import Logo from "../../../public/images/logo/Logo1.png";
 import SocialIcons from "../layouts/client/FooterClient/SocialIcons";
 import FooterLink from "../layouts/client/FooterClient/FooterLink";
 
