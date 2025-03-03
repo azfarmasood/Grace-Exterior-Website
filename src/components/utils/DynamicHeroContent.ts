@@ -7,55 +7,48 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
   {
     slug: "roofing",
     content1: {
-      title: "Exceptional Roofing Solutions",
-      description:
-        "At Singh Contracting & Exterior, we provide top-tier roofing services that merge our expertise, quality craftsmanship, and reliability. Your roof does more than shield your home; it ensures your safety and comfort. Understanding this, we offer a variety of roofing services customized to meet your specific requirements.",
+      title: "Premium Roofing Services Calgary",
+      description: "Grace Exterior delivers exceptional roofing solutions that combine superior craftsmanship with lasting durability. Our Calgary-based experts provide comprehensive roofing services designed to protect your home through every season. From precision installations to expert repairs, we ensure your roof maintains its integrity while enhancing your property's value.",
       image1: Image12.src,
       image2: Image13.src,
       image3: Image14.src,
-      alt: "Singh Contracting & Exterior",
+      alt: "Grace Exterior Roofing Services Calgary",
     },
     content2: {
-      title: "Comprehensive Roofing Expertise",
-      description:
-        "Singh Contracting & Exterior goes beyond simple roof repairs; we deliver peace of mind. Our skilled team offers specialized roofing services designed to protect your home while enhancing its aesthetic appeal.",
+      title: "Comprehensive Roofing Excellence",
+      description: "Experience unmatched roofing expertise with Grace Exterior. Our skilled team delivers specialized roofing solutions that not only protect your investment but also enhance your home's aesthetic appeal. We combine premium materials with expert installation to ensure your roof stands strong against Calgary's challenging weather conditions.",
       bulletpoints: [
-        "Thorough Roof Assessments",
-        "Professional Roof Repairs",
-        "Complete Roof Replacements",
-        "Roof Maintenance Services",
+        "Professional Roof Installation",
+        "Emergency Roof Repairs",
+        "Preventive Maintenance Programs",
+        "Storm Damage Assessment",
+        "Extended Warranty Options"
       ],
     },
     content3: {
-      title: "Why Partner with Singh Contracting & Exterior for Roofing?",
-      description:
-        "Choosing Singh Contracting & Exterior is choosing a partner you can trust with your home’s protection and visual appeal. Contact us today for a consultation and discover roofing services that exceed your expectations.",
+      title: "Why Choose Grace Exterior for Your Roofing Needs?",
+      description: "Discover why Calgary homeowners trust Grace Exterior as their preferred roofing contractor:",
       bulletpoints: [
         {
-          span: "Masterful Craftsmanship",
-          bulletpoints:
-            "Choosing Singh Contracting & Exterior is choosing a partner you can trust with your home’s protection and visual appeal. Contact us today for a consultation and discover roofing services that exceed your expectations.",
+          span: "Calgary Roofing Experts",
+          bulletpoints: "Our certified roofing specialists bring extensive experience in Calgary's unique climate conditions, ensuring your roof performs optimally year-round."
         },
         {
-          span: "Exceptional Customer Service",
-          bulletpoints:
-            "Our commitment to customer satisfaction is at the heart of everything we do. We listen to your needs and provide solutions that exceed your expectations.",
+          span: "Premium Materials",
+          bulletpoints: "We exclusively use high-grade roofing materials engineered for Canadian winters, offering superior protection and longevity."
         },
         {
-          span: "Guaranteed Quality",
-          bulletpoints:
-            "We stand behind our work with a commitment to quality and durability. Your satisfaction is our top priority.",
+          span: "Comprehensive Protection",
+          bulletpoints: "Our roofing solutions include advanced weatherproofing and ventilation systems, maximizing your roof's lifespan and energy efficiency."
         },
         {
-          span: "Timely Project Completion",
-          bulletpoints:
-            "We understand the importance of timely completion. Our team works efficiently to get your roofing project done right the first time.",
+          span: "Professional Service",
+          bulletpoints: "From detailed inspections to timely project completion, our team maintains the highest standards of professionalism and workmanship."
         },
         {
-          span: "Expert Advice and Recommendations",
-          bulletpoints:
-            "Our team of experts is here to provide you with expert advice and recommendations. We listen to your needs and provide solutions that exceed your expectations.",
-        },
+          span: "Peace of Mind Guarantee",
+          bulletpoints: "Every roofing project is backed by our comprehensive warranty and commitment to customer satisfaction, ensuring lasting value for your investment."
+        }
       ],
     },
     isImageComparasionAvailable: true,
@@ -63,50 +56,43 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
   {
     slug: "exterior",
     content1: {
-      title: "Premier Exterior Enhancements",
-      description:
-        "At Singh Contracting & Exterior, we focus on elevating the beauty and strength of your home’s exterior. Our skilled team provides a range of services designed to transform your property into a visually appealing and durable space.",
+      title: "Professional Exterior Renovations Calgary",
+      description: "Grace Exterior delivers exceptional exterior renovation services that combine aesthetic excellence with structural integrity. Our comprehensive approach ensures your home not only looks stunning but also stands strong against Calgary's diverse weather conditions.",
       image1: Image12.src,
       image2: Image13.src,
       image3: Image14.src,
-      alt: "Singh Contracting & Exterior",
+      alt: "Grace Exterior Renovation Services Calgary",
     },
     content2: {
-      title: "Elevate Your Home’s Exterior",
-      description:
-        "Discover our specialized exterior services where durability meets stunning design. At Singh Contracting & Exterior, we are committed to enhancing the outer appearance of your home while ensuring it stands strong against the elements.",
+      title: "Complete Exterior Transformation Solutions",
+      description: "Transform your property with Grace Exterior's premium renovation services. We specialize in creating stunning, weather-resistant exteriors that enhance your home's value and curb appeal while providing superior protection.",
       bulletpoints: [
-        "Custom Siding Installations",
-        "Expert Stucco Finishes",
-        "Hardy Vinyl Siding",
-        "Professional Exterior Painting",
+        "Custom Exterior Design Solutions",
+        "Professional Siding Installation",
+        "Complete Exterior Makeovers",
+        "Energy-Efficient Upgrades"
       ],
     },
     content3: {
-      title: "Why Choose Singh Contracting & Exterior for Your Exterior Needs?",
-      description:
-        "Choosing Singh Contracting & Exterior means investing in quality and dependability. Let us transform your home’s exterior into a work of art. Contact us today for a consultation, and experience the exceptional service and craftsmanship that sets us apart.",
+      title: "The Grace Exterior Advantage in Exterior Renovations",
+      description: "Experience the difference of working with Calgary's premier exterior renovation experts.",
       bulletpoints: [
         {
-          span: "Expert Craftsmanship:",
-          bulletpoints:
-            "Our seasoned craftsmen deliver exceptional work with a focus on precision and detail, ensuring a flawless finish in every project.",
+          span: "Design Excellence",
+          bulletpoints: "Our designers create custom exterior solutions that perfectly balance aesthetics with functionality, enhancing your home's unique character."
         },
         {
-          span: "Top-Quality Materials:",
-          bulletpoints:
-            "We prioritize using the best materials that ensure long-lasting protection and beauty for your home’s exterior.",
+          span: "Superior Materials",
+          bulletpoints: "We partner with industry-leading manufacturers to provide the highest quality materials that ensure lasting beauty and protection."
         },
         {
-          span: "Transparent Communication:",
-          bulletpoints:
-            "We believe in keeping you informed every step of the way, ensuring your confidence in the progress and outcome of your project.",
+          span: "Professional Installation",
+          bulletpoints: "Our certified installation teams deliver precise, efficient work that meets the highest industry standards."
         },
         {
-          span: "On-Time Delivery:",
-          bulletpoints:
-            "We respect your time and work diligently to complete projects on schedule without compromising on quality, reducing any disruption to your life.",
-        },
+          span: "Comprehensive Service",
+          bulletpoints: "From initial design to final inspection, we manage every aspect of your exterior renovation with meticulous attention to detail."
+        }
       ],
     },
     isImageComparasionAvailable: false,
@@ -114,49 +100,43 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
   {
     slug: "stucco",
     content1: {
-      title: "Masterful Stucco Services",
-      description:
-        "At Singh Contracting & Exterior, we excel in the art of stucco, turning everyday exteriors into stunning architectural masterpieces. Our stucco services are more than just applications; they are a blend of creativity, craftsmanship, and long-lasting durability.",
+      title: "Premium Stucco Services in Calgary",
+      description: "Grace Exterior leads Calgary's stucco industry with innovative applications and superior craftsmanship. Our expert team combines traditional techniques with modern technology to deliver stunning, weather-resistant stucco finishes that enhance your property's value and curb appeal.",
       image1: Image12.src,
       image2: Image13.src,
       image3: Image14.src,
-      alt: "Singh Contracting & Exterior",
+      alt: "Grace Exterior Stucco Services Calgary",
     },
     content2: {
-      title: "Elevate Your Home with Expert Stucco Applications",
-      description:
-        "Welcome to our specialized stucco services, where artistry merges with strength. At Singh Contracting & Exterior, we pride ourselves on transforming your property’s exterior with our finely crafted stucco applications. Our team of experienced artisans combines technical skill with artistic vision to ensure your home not only withstands the elements but also exudes sophistication.",
+      title: "Transform Your Home with Expert Stucco",
+      description: "Experience the Grace Exterior difference in stucco application. Our certified professionals deliver flawless finishes that not only beautify your home but also provide superior protection against Calgary's challenging weather conditions. We specialize in both modern and traditional stucco techniques, ensuring your property stands out with elegance and durability.",
       bulletpoints: [
-        "Custom Stucco Finishes",
-        "Repair and Restoration",
-        "Waterproofing Solutions",
+        "Custom Textured Stucco Finishes",
+        "Professional Stucco Repairs & Restoration",
+        "Weather-Resistant Stucco Applications",
+        "Modern & Traditional Stucco Designs"
       ],
     },
     content3: {
-      title: "Why Trust Singh Contracting & Exterior with Your Stucco Project?",
-      description:
-        "Choosing Singh Contracting & Exterior means investing in quality and dependability. Let us transform your home’s exterior into a work of art. Contact us today for a consultation, and experience the exceptional service and craftsmanship that sets us apart.",
+      title: "Why Choose Grace Exterior for Your Stucco Project?",
+      description: "Join countless satisfied Calgary homeowners who trust Grace Exterior for premium stucco services. Our commitment to excellence and attention to detail set us apart in the industry.",
       bulletpoints: [
         {
-          span: "Artistic Excellence::",
-          bulletpoints:
-            "Our craftsmen approach each project as a work of art, combining creativity and technical expertise to deliver Stucco finishes that captivate and endure.",
+          span: "Expert Craftsmanship",
+          bulletpoints: "Our certified stucco specialists bring years of experience and technical expertise to every project, ensuring superior results that last."
         },
         {
-          span: "Quality Materials:",
-          bulletpoints:
-            "We utilize premium Stucco materials that not only enhance the beauty of your home but also provide exceptional durability and weather resistance.",
+          span: "Premium Materials",
+          bulletpoints: "We use only the highest quality stucco materials, specifically chosen for Calgary's climate, ensuring long-lasting durability and beauty."
         },
         {
-          span: "Professional Repairs:",
-          bulletpoints:
-            "Whether it's minor touch-ups or extensive repairs, our team ensures that your Stucco remains flawless, standing strong against wear and tear.",
+          span: "Climate-Adapted Solutions",
+          bulletpoints: "Our stucco applications are specially designed to withstand Calgary's extreme weather conditions, providing year-round protection."
         },
         {
-          span: "Clear Consultation:",
-          bulletpoints:
-            "We consult closely with you, understanding your vision and preferences, ensuring that the final Stucco finish perfectly aligns with your expectations.",
-        },
+          span: "Detailed Consultation",
+          bulletpoints: "We work closely with you to understand your vision, providing expert guidance to achieve the perfect stucco finish for your home."
+        }
       ],
     },
     isImageComparasionAvailable: false,
@@ -164,263 +144,230 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
   {
     slug: "vinyl-siding",
     content1: {
-      title: "Superior Vinyl Siding Services",
-      description:
-        "At Singh Contracting & Exterior, we provide exceptional vinyl siding services designed to enhance the appearance and durability of your property. Vinyl siding is a popular choice due to its long-lasting nature, minimal maintenance, and wide range of aesthetic options. Whether you’re seeking a fresh installation, repairs, or regular maintenance, our team is committed to delivering outstanding results that align with your specific needs and exceed your expectations.",
+      title: "Premium Vinyl Siding Installation Calgary",
+      description: "Grace Exterior specializes in superior vinyl siding solutions that combine durability with elegant design. Our Calgary-based experts deliver professional installations that enhance your home's energy efficiency while providing lasting protection against Alberta's challenging weather conditions.",
       image1: Image12.src,
       image2: Image13.src,
       image3: Image14.src,
-      alt: "Singh Contracting & Exterior",
+      alt: "Grace Exterior Vinyl Siding Services Calgary"
     },
     content2: {
-      title: "Elevate Your Home's Exterior with Vinyl Siding",
-      description:
-        "Vinyl siding offers a cost-effective way to blend style with functionality. Available in an array of colors and styles, it allows you to achieve the perfect look for your home or multi-family property. Our vinyl siding services cover expert installation, repair, and ongoing maintenance, ensuring your siding not only looks great but also provides long-term protection. With its strong resistance to weather and low maintenance requirements, vinyl siding is a smart investment for safeguarding your property’s exterior.",
+      title: "Advanced Vinyl Siding Solutions",
+      description: "Discover the perfect blend of beauty and durability with our premium vinyl siding services. Our expert team specializes in installing high-performance vinyl siding that not only enhances your home's appearance but also provides superior insulation and weather protection.",
       bulletpoints: [
-        "Vinyl Siding Installation",
-        "Vinyl Siding Repair",
-        "Vinyl Siding Maintenance",
-        "Vinyl Siding Replacement",
-        "Vinyl Siding Customization",
-      ],
+        "Premium Vinyl Siding Installation",
+        "Energy-Efficient Siding Solutions",
+        "Custom Color & Style Selection",
+        "Professional Repairs & Maintenance",
+        "Lifetime Warranty Options"
+      ]
     },
     content3: {
-      title: "Why Choose Singh Contracting & Exterior for Vinyl Siding?",
+      title: "Why Choose Grace Exterior for Vinyl Siding?",
+      description: "Experience the Grace Exterior difference with our industry-leading vinyl siding services in Calgary.",
       bulletpoints: [
         {
-          span: "Expert Installation:",
-          bulletpoints:
-            "Our skilled professionals ensure precise vinyl siding installation, guaranteeing a secure fit and a polished look that enhances your property’s curb appeal.",
+          span: "Calgary's Siding Experts",
+          bulletpoints: "Our certified installers bring extensive experience in Calgary's unique climate conditions, ensuring your siding performs optimally year-round."
         },
         {
-          span: "Durable and Low Maintenance:",
-          bulletpoints:
-            "Vinyl siding is designed to withstand harsh weather conditions and requires minimal upkeep, making it a cost-effective and low-maintenance solution for your home or multi-family property.",
+          span: "Premium Materials",
+          bulletpoints: "We exclusively use high-grade vinyl siding products engineered for Canadian winters, offering superior durability and weather resistance."
         },
         {
-          span: "Variety of Styles and Colours:",
-          bulletpoints:
-            "We offer a wide selection of vinyl siding options to match your design preferences and complement your property's architecture, providing both traditional and modern aesthetics.",
+          span: "Design Excellence",
+          bulletpoints: "Our design consultants help you choose from an extensive selection of styles and colors to perfectly complement your home's architecture."
         },
         {
-          span: "Cost-Effective Solutions:",
-          bulletpoints:
-            " Vinyl siding offers great value for money. Our services provide a durable, attractive solution that fits within your budget while delivering high-quality results.",
+          span: "Energy Efficiency",
+          bulletpoints: "Our vinyl siding solutions include advanced insulation options that can significantly improve your home's energy efficiency."
         },
         {
-          span: "Customer Satisfaction:",
-          bulletpoints:
-            "At Singh Contracting & Exterior, we prioritize your satisfaction. From the initial consultation to project completion, we work closely with you to ensure that your vinyl siding meets your expectations and enhances your property.",
-        },
-      ],
+          span: "Lifetime Value",
+          bulletpoints: "With professional installation and premium materials, our vinyl siding provides lasting beauty and protection for your home."
+        }
+      ]
     },
-    isImageComparasionAvailable: false,
+    isImageComparasionAvailable: true
   },
   {
     slug: "smart-board",
     content1: {
-      title: "Smart Board Services",
-      description:
-        "At Singh Contracting & Exterior, we specialize in advanced Smart Board services that elevate the functionality and visual appeal of your property’s exterior. Smart Boards are renowned for their exceptional durability, modern aesthetics, and versatility, making them an excellent choice for siding and cladding. Our team is committed to providing superior Smart Board installations, repairs, and maintenance to ensure your property reaps the full benefits of this cutting-edge material.",
+      title: "Advanced Smart Board Solutions Calgary",
+      description: "Grace Exterior leads Calgary's Smart Board installation services with cutting-edge expertise and precision craftsmanship. Our innovative approach combines modern technology with superior installation techniques to deliver durable, aesthetically pleasing exteriors that stand the test of time.",
       image1: Image12.src,
       image2: Image13.src,
       image3: Image14.src,
-      alt: "Singh Contracting & Exterior",
+      alt: "Grace Exterior Smart Board Services Calgary"
     },
     content2: {
-      title: "Transform Your Exterior with Smart Boards",
-      description:
-        "Smart Boards offer a unique blend of durability, style, and low maintenance, making them a top choice for exterior cladding. Engineered from high-quality materials, these boards are designed to endure harsh weather conditions while maintaining their attractive appearance. Our Smart Board services encompass expert installation, precise repairs, and regular maintenance, ensuring your property remains both beautiful and protected. Whether you’re aiming to update your home’s exterior or improve a multi-family property, our Smart Board solutions provide a modern, reliable, and aesthetically pleasing option.",
+      title: "Revolutionary Smart Board Technology",
+      description: "Experience the future of exterior cladding with our advanced Smart Board solutions. Our expert team specializes in installing this innovative material, providing superior durability, weather resistance, and modern aesthetics for your property.",
       bulletpoints: [
-        "Smart Board Installation",
-        "Smart Board Repair",
-        "Smart Board Maintenance",
-        "Smart Board Custom Cladding Solutions",
-        "Smart Board Replacement",
-      ],
+        "Professional Smart Board Installation",
+        "Custom Design Solutions",
+        "Weather-Resistant Applications",
+        "Modern Finish Options",
+        "Expert Maintenance Services"
+      ]
     },
     content3: {
-      title: "Why Choose Singh Contracting & Exterior for Smart Board Services?",
-      descriptionTop:
-        "Choosing Singh Contracting & Exterior for your Smart Board needs means opting for excellence, precision, and unparalleled customer service. Here’s why our Smart Board services are the best choice for your property:",
+      title: "The Grace Exterior Smart Board Advantage",
+      descriptionTop: "Discover why Calgary homeowners choose Grace Exterior for premium Smart Board installations:",
       bulletpoints: [
         {
-          span: "Expert Installation:",
-          bulletpoints:
-            "Our skilled team ensures precise installation of Smart Boards, following industry best practices to deliver a flawless finish that enhances both the durability and aesthetics of your property.",
+          span: "Technical Excellence",
+          bulletpoints: "Our certified installers are specially trained in the latest Smart Board installation techniques, ensuring optimal performance and longevity."
         },
         {
-          span: "Durable and Low Maintenance:",
-          bulletpoints:
-            "Smart Boards are known for their resistance to weathering and minimal upkeep requirements. We ensure that your Smart Boards are installed correctly to maximize their longevity and performance.",
+          span: "Climate-Specific Solutions",
+          bulletpoints: "We customize our Smart Board installations to withstand Calgary's unique weather challenges, providing year-round protection."
         },
         {
-          span: "Custom Solutions:",
-          bulletpoints:
-            "We offer tailored Smart Board solutions to meet your specific design preferences and property needs, providing a modern and versatile exterior that complements your property's style.",
+          span: "Modern Aesthetics",
+          bulletpoints: "Our Smart Board solutions offer contemporary design options that enhance your property's architectural appeal."
         },
         {
-          span: "Commitment to Quality:",
-          bulletpoints: "At Singh Contracting & Exterior, we pride ourselves on delivering high-quality results. Our attention to detail and dedication to customer satisfaction make us a trusted choice for Smart Board services.",
-        },
-        {
-          span: "Comprehensive Service:",
-          bulletpoints: "From installation to repair and maintenance, we provide a complete range of Smart Board services, ensuring your property remains in excellent condition."
+          span: "Quality Assurance",
+          bulletpoints: "Every installation follows strict quality control measures, ensuring your Smart Board exterior delivers lasting value and performance."
         }
-      ],
-      isDescriptionTopAvailable: true,
+      ]
     },
-    isImageComparasionAvailable: false,
+    isImageComparasionAvailable: true
   },
   {
     slug: "soffit-fascia",
     content1: {
-      title: "Premier Soffit and Fascia Services",
-      description:
-        "At Singh Contracting & Exterior, we recognize the importance of soffits and fascias in your home’s exterior system. These essential components not only enhance the visual appeal of your property but also offer critical protection and support. Our expert team is dedicated to providing top-notch soffit and fascia services to ensure your home remains both attractive and well-maintained.",
+      title: "Expert Soffit & Fascia Services Calgary",
+      description: "Grace Exterior delivers professional soffit and fascia solutions that protect and beautify your home's exterior. Our Calgary-based experts ensure proper ventilation and moisture protection while enhancing your property's architectural details.",
       image1: Image12.src,
       image2: Image13.src,
       image3: Image14.src,
-      alt: "Singh Contracting & Exterior",
+      alt: "Grace Exterior Soffit and Fascia Services Calgary"
     },
     content2: {
-      title: "Essential Soffit and Fascia Solutions",
-      description: "Soffits and fascias play a vital role in your home’s exterior system. Soffits are the underside of roof overhangs, while fascias are the boards that run along the roofline. Together, they protect your home from water damage, support the roof, and enhance the overall look of your property. At Singh Contracting & Exterior, we specialize in the installation, repair, and maintenance of soffits and fascias, using top-quality materials and techniques to ensure durability and visual appeal.",
+      title: "Complete Soffit & Fascia Solutions",
+      description: "Protect your home's structural integrity with our comprehensive soffit and fascia services. We combine premium materials with expert installation to ensure proper ventilation and lasting protection for your roof system.",
       bulletpoints: [
-        "Soffit Installation",
-        "Fascia Installation",
-        "Soffit Repair",
-        "Fascia Repair",
-        "Soffit and Fascia Maintenance",
-      ],
+        "Professional Installation Services",
+        "Custom Ventilation Solutions",
+        "Premium Material Options",
+        "Expert Repairs & Maintenance",
+        "Color-Matched Systems"
+      ]
     },
     content3: {
-      title: "Why Choose Singh Contracting & Exterior for Soffit and Fascia Services?",
-      descriptionTop: "Choosing Singh Contracting & Exterior for your soffit and fascia needs means opting for excellence in every aspect of the service. Here’s why our soffit fascia services stand out:",
+      title: "Why Trust Grace Exterior for Soffit & Fascia?",
+      descriptionTop: "Experience the difference of working with Calgary's soffit and fascia experts:",
       bulletpoints: [
         {
-          span: "Expert Installation:",
-          bulletpoints: "Our skilled professionals provide precise installation of soffits and fascias, ensuring a seamless and secure fit that enhances the protection and appearance of your property."
+          span: "Ventilation Expertise",
+          bulletpoints: "Our solutions ensure optimal attic ventilation, preventing moisture damage and extending your roof's lifespan."
         },
         {
-          span: "Durable Materials:",
-          bulletpoints: "We use only the highest quality materials for soffits and fascias, ensuring long-lasting performance and resistance to the elements.",
+          span: "Weather Protection",
+          bulletpoints: "We install systems designed specifically for Calgary's climate, providing superior protection against moisture and weather damage."
         },
         {
-          span: "Comprehensive Repairs:",
-          bulletpoints: "Our installation and repair services ensure that your soffits and fascias look great and function properly, enhancing the overall appearance of your property."
+          span: "Aesthetic Integration",
+          bulletpoints: "Our soffit and fascia solutions seamlessly blend with your home's exterior design, enhancing its overall appearance."
         },
         {
-          span: "Comprehensive Service:",
-          bulletpoints: "From minor repairs to extensive damage restoration, our team is equipped to handle all types of soffit and fascia issues, restoring your home’s exterior to its best condition."
-        },
-        {
-          span: "Regular Maintenance:",
-          bulletpoints: "To extend the lifespan of your soffits and fascias, we offer maintenance services that prevent common issues and keep your home’s exterior in top shape."
-        },
-        {
-          span: "Customer Satisfaction:",
-          bulletpoints: "Our commitment to quality and customer satisfaction is unwavering. We work closely with you to ensure that our soffit and fascia services meet your expectations and enhance the overall look and functionality of your property."
+          span: "Quality Materials",
+          bulletpoints: "We use only premium-grade materials that offer superior durability and require minimal maintenance."
         }
-      ],
-      isDescriptionTopAvailable: true
+      ]
     },
-    isImageComparasionAvailable: false
+    isImageComparasionAvailable: true
   },
   {
     slug: "eavestrough",
     content1: {
-      title: "Comprehensive Eavestrough Services",
-      description: "At Singh Contracting & Exterior, we offer expert eavestrough services designed to ensure your property’s drainage system operates seamlessly. Proper maintenance and installation of eavestroughs are essential for safeguarding your home against water damage and managing rainwater effectively. Our skilled team is equipped to handle all aspects of eavestrough care, from installation to repairs and maintenance, with precision and dedication.",
+      title: "Professional Eavestrough Services Calgary",
+      description: "Grace Exterior provides expert eavestrough solutions that effectively manage water drainage while protecting your home's foundation. Our Calgary-focused services ensure your property remains protected through all seasons.",
       image1: Image12.src,
       image2: Image13.src,
       image3: Image14.src,
-      alt: "Singh Contracting & Exterior",
+      alt: "Grace Exterior Eavestrough Services Calgary"
     },
     content2: {
-      title: "Essential Eavestrough Solutions",
-      description: "Our eavestrough services focus on the crucial aspects of rainwater management. We specialize in the installation, repair, and maintenance of high-quality eavestrough systems that direct rainwater away from your home. By using premium materials and advanced techniques, we ensure that your eavestroughs effectively channel water, prevent leaks, and protect your property from potential damage. Trust our expertise to keep your eavestroughs in top condition, safeguarding your home’s foundation and exterior.",
+      title: "Complete Eavestrough Solutions",
+      description: "Protect your home with our professional eavestrough services. We specialize in seamless installations, repairs, and maintenance to ensure effective water management and property protection.",
       bulletpoints: [
-        "Eavestrough Installation",
-        "Eavestrough Repair",
-        "Eavestrough Maintenance",
-        "Eavestrough Cleaning",
-        "Eavestrough Gutter Guard Installation",
-      ],
+        "Seamless Eavestrough Installation",
+        "Professional Repairs & Maintenance",
+        "Gutter Guard Solutions",
+        "Downspout Optimization",
+        "Custom Color Options"
+      ]
     },
     content3: {
-      title: "Why Choose Our Eavestrough Services?",
-      descriptionTop: "Choosing Singh Contracting & Exterior for your Eavestrough needs offers numerous benefits:",
+      title: "The Grace Exterior Eavestrough Advantage",
+      descriptionTop: "Trust Calgary's eavestrough experts for superior water management solutions:",
       bulletpoints: [
         {
-          span: "Expert Installation:",
-          bulletpoints: "Our skilled professionals handle eavestrough installations with meticulous attention to detail, ensuring proper alignment and secure fittings for optimal performance.",
+          span: "Professional Installation",
+          bulletpoints: "Our certified team ensures precise installation for optimal water flow and property protection."
         },
         {
-          span: "Reliable Repairs:",
-          bulletpoints: "We provide prompt and reliable repair services to address issues such as leaks, blockages, and damage, restoring your eavestrough system to peak condition."
+          span: "Weather-Ready Solutions",
+          bulletpoints: "We install systems designed to handle Calgary's heavy rains and snow, preventing ice dams and water damage."
         },
         {
-          span: "Comprehensive Maintenance:",
-          bulletpoints: "Regular maintenance is key to preventing costly repairs. Our maintenance services include thorough inspections, cleaning, and adjustments to keep your eavestroughs functioning efficiently.",
+          span: "Preventive Maintenance",
+          bulletpoints: "Our comprehensive maintenance programs help prevent costly repairs and extend system longevity."
         },
         {
-          span: "Durable Solutions:",
-          bulletpoints: "We use high-quality materials that are built to last, offering long-term durability and resistance to weather-related wear and tear."
-        },
-        {
-          span: "Customer Satisfaction:",
-          bulletpoints: "Your satisfaction is our top priority. We work closely with you to understand your needs and ensure that our services meet or exceed your expectations, delivering results that protect your home and enhance its longevity."
+          span: "Quality Materials",
+          bulletpoints: "We use premium materials and seamless technology for superior performance and durability."
         }
-      ],
-      isDescriptionTopAvailable: true
+      ]
     },
-    isImageComparasionAvailable: false,
+    isImageComparasionAvailable: true
   },
   {
     slug: "hardy",
     content1: {
-      title: "Specialized Hardy Services",
-      description: "At Singh Contracting & Exterior, we provide expert Hardy services designed to boost the durability and aesthetic appeal of your property. Known for its exceptional resilience and low maintenance, Hardy is an ideal material for exterior applications. Our experienced team offers a complete range of Hardy services, from installation to repairs, ensuring your property enjoys the full benefits of this superior material.",
+      title: "Premium Hardy Board Installation Calgary",
+      description: "Grace Exterior specializes in professional Hardy Board installations that combine superior durability with elegant design. Our Calgary experts deliver lasting protection and beauty for your home's exterior.",
       image1: Image12.src,
       image2: Image13.src,
       image3: Image14.src,
-      alt: "Singh Contracting & Exterior",
+      alt: "Grace Exterior Hardy Board Services Calgary"
     },
     content2: {
-      title: "Enhance Your Exterior with Hardy Solutions",
-      description: "Our Hardy services are crafted to offer the ultimate combination of protection and style for your home. Hardy, a premier material celebrated for its durability and weather resistance, is perfect for siding and other exterior needs. At Singh Contracting & Exterior, we excel in the installation, repair, and maintenance of Hardy products, ensuring your property remains well-protected and visually appealing. With our expertise, you’ll benefit from a low-maintenance exterior that endures harsh weather while adding significant value to your home.",
+      title: "Advanced Hardy Board Solutions",
+      description: "Experience the ultimate in exterior protection with our Hardy Board services. We provide expert installation of this premium fiber cement siding, offering unmatched durability and style options.",
       bulletpoints: [
-        "Hardy Siding Installation",
-        "Hardy Siding Repair",
-        "Hardy Siding Maintenance",
-        "Hardy Trim and Moulding Installation",
-        "Hardy Panel Replacement",
-      ],
+        "Professional Hardy Board Installation",
+        "Custom Design Solutions",
+        "Expert Repairs & Maintenance",
+        "Color Plus Technology Options",
+        "Weather-Resistant Applications"
+      ]
     },
     content3: {
-      title: "Why Opt for Singh Contracting & Exterior’s Hardy Services?",
-      description: "Choosing Singh Contracting & Exterior for your Hardy services means partnering with a team that values quality, precision, and customer satisfaction above all else. Let us enhance your property with our expert Hardy solutions.",
+      title: "Why Choose Grace Exterior for Hardy Board?",
+      description: "Discover the advantages of working with Calgary's Hardy Board experts:",
       bulletpoints: [
         {
-          span: "Precision Installation:",
-          bulletpoints: " Our team is thoroughly trained in Hardy installations, ensuring that every aspect is executed with precision. We adhere to best practices to deliver a flawless finish that enhances both durability and curb appeal.",
+          span: "Certified Installation",
+          bulletpoints: "Our team is specially trained in Hardy Board installation, ensuring optimal performance and warranty protection."
         },
         {
-          span: "Durable Results:",
-          bulletpoints: "Hardy products are known for their longevity, but proper installation is crucial. Our meticulous approach guarantees that your Hardy exterior will withstand the elements for many years.",
+          span: "Climate-Specific Solutions",
+          bulletpoints: "We install Hardy Board systems designed to excel in Calgary's challenging climate conditions."
         },
         {
-          span: "Tailored Solutions:",
-          bulletpoints: "We recognize that each property is unique. That’s why we offer customized Hardy solutions to fit your specific needs and aesthetic preferences, whether you seek a traditional or modern look."
+          span: "Design Expertise",
+          bulletpoints: "Our consultants help you select the perfect Hardy Board style and color to enhance your home's architecture."
         },
         {
-          span: "Commitment to Satisfaction:",
-          bulletpoints: "At Singh Contracting & Exterior, your satisfaction is our top priority. We collaborate with you throughout the project to ensure your expectations are met or exceeded. Our dedication to quality and reliability has established us as a trusted name in exterior services."
-        },
-      ],
-      isDescriptionTopAvailable: false,
+          span: "Quality Assurance",
+          bulletpoints: "We maintain the highest installation standards, backed by comprehensive warranties and our commitment to excellence."
+        }
+      ]
     },
-    isImageComparasionAvailable: false,
+    isImageComparasionAvailable: true
   },
 ];
