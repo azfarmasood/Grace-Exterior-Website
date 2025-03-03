@@ -73,6 +73,11 @@ const HeroDynamicComponent = ({
             <h3 className="box-border text-slate-950 text-[1.63rem] leading-8 font-semibold mb-4">
               {content3.title}
             </h3>
+            {content3.isDescriptionTopAvailable && (
+              <p className="box-border font-medium h-20 leading-[1.88rem] pt-4 mb-4">
+                {content3.descriptionTop}
+              </p>
+            )}
             <ul className="space-y-2">
               {content3.bulletpoints.map((items, index) => (
                 <li key={index} className="flex items-baseline gap-4">

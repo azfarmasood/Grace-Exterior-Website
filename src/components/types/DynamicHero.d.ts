@@ -22,8 +22,10 @@ interface Content3BulletpointsProps {
 
 interface Content3Props {
     title: string;
-    description: string;
+    description?: string;
     bulletpoints: Content3BulletpointsProps[];
+    descriptionTop?: string;
+    isDescriptionTopAvailable?: boolean;
 }
 
 export interface DynamicHeroProps {
