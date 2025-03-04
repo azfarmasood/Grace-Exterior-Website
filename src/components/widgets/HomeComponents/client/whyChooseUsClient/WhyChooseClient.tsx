@@ -65,7 +65,7 @@ const WhyChooseUsContent = () => {
           transition={{ duration: 0.6 }}
           className="max-w-lg mx-auto lg:mx-0 text-center lg:text-left"
         >
-          <h2 className="text-base font-bold uppercase mb-4 tracking-[3px] text-[#E31E24]">
+          <h2 className="text-base font-bold uppercase mb-4 sm:mt-0 mt-10 tracking-[3px] text-[#E31E24]">
             Why Choose Us
           </h2>
           <h1 className="text-3xl lg:text-5xl font-medium mb-4 leading-normal">

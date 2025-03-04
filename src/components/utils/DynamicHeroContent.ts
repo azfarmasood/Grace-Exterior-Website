@@ -188,7 +188,7 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
         }
       ]
     },
-    isImageComparasionAvailable: true
+    isImageComparasionAvailable: false
   },
   {
     slug: "smart-board",
@@ -231,9 +231,10 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
           span: "Quality Assurance",
           bulletpoints: "Every installation follows strict quality control measures, ensuring your Smart Board exterior delivers lasting value and performance."
         }
-      ]
+      ],
+      isDescriptionTopAvailable: true
     },
-    isImageComparasionAvailable: true
+    isImageComparasionAvailable: false
   },
   {
     slug: "soffit-fascia",
@@ -276,9 +277,10 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
           span: "Quality Materials",
           bulletpoints: "We use only premium-grade materials that offer superior durability and require minimal maintenance."
         }
-      ]
+      ],
+      isDescriptionTopAvailable: true
     },
-    isImageComparasionAvailable: true
+    isImageComparasionAvailable: false
   },
   {
     slug: "eavestrough",
@@ -321,9 +323,10 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
           span: "Quality Materials",
           bulletpoints: "We use premium materials and seamless technology for superior performance and durability."
         }
-      ]
+      ],
+      isDescriptionTopAvailable: true
     },
-    isImageComparasionAvailable: true
+    isImageComparasionAvailable: false
   },
   {
     slug: "hardy",
@@ -368,6 +371,6 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
         }
       ]
     },
-    isImageComparasionAvailable: true
+    isImageComparasionAvailable: false
   },
 ];

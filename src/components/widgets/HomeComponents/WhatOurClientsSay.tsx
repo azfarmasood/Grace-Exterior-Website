@@ -32,7 +32,7 @@ const WhatOurClientsSaySection = () => {
               }}
             >
               <div className="h-8 -mb-3.5 w-full">
-                <p className="h-8 mb-4">Testimonials</p>
+                <p className="h-8 mb-4">our reviews</p>
               </div>
             </div>
 
