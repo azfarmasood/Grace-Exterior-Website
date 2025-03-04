@@ -17,10 +17,12 @@ export async function POST(req: NextRequest) {
 
   try {
     const transporter = nodemailer.createTransport({
-      service: "gmail",
+      host: "mail.privateemail.com", // Namecheap Private Email SMTP Server
+      port: 587, // TLS ke liye 587, SSL ke liye 465
+      secure: false, // 465 ke liye true
       auth: {
-        user: process.env.EMAIL_USER,
-        pass: process.env.EMAIL_PASS,
+        user: "info@graceexterior.ca", // Business Email
+        pass: process.env.EMAIL_PASS, // .env file me rakho
       },
       tls: {
         rejectUnauthorized: false,
@@ -39,7 +41,7 @@ export async function POST(req: NextRequest) {
 
     // Send confirmation email to the user
     await transporter.sendMail({
-      from: process.env.EMAIL_USER,
+      from: `"Grace Exterior" <info@graceexterior.ca>`,
       to: email,
       subject: "Thank You for Requesting a Quote - Grace Exterior",
       text: `Dear ${name},
@@ -57,11 +59,11 @@ Best regards,
 Grace Exterior Team`,
     });
 
-    // Send notification email to business
+    // Send notification email to admin (info@graceexterior.ca)
     await transporter.sendMail({
-      from: process.env.EMAIL_USER,
-      to: "afnan.sid0@gmail.com",
-      subject: "New Quote Request",
+      from: `"Grace Exterior" <info@graceexterior.ca>`,
+      to: "info@graceexterior.ca", // Admin Email
+      subject: "New Quote Request Received",
       text: `New quote request received:
 
 Customer Information:

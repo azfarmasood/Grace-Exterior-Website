@@ -8,10 +8,12 @@ export async function POST(req: NextRequest) {
 
   try {
     const transporter = nodemailer.createTransport({
-      service: "gmail",
+      host: "mail.privateemail.com", // Namecheap Private Email SMTP Server
+      port: 587, // TLS ke liye 587, SSL ke liye 465
+      secure: false, // 465 ke liye true
       auth: {
-        user: process.env.EMAIL_USER,
-        pass: process.env.EMAIL_PASS,
+        user: "info@graceexterior.ca", // Business Email
+        pass: process.env.EMAIL_PASS, // .env file me rakho
       },
       tls: {
         rejectUnauthorized: false,
@@ -20,18 +22,31 @@ export async function POST(req: NextRequest) {
 
     // Send confirmation email to the user
     await transporter.sendMail({
-      from: process.env.EMAIL_USER,
+      from: `"Grace Exterior" <info@graceexterior.ca>`,
       to: email,
       subject: "Hail Renovation Inquiry Received",
-      text: `Dear ${name},\n\nThank you for contacting us regarding your hail renovation needs. We have received your inquiry and will get back to you shortly.\n\nBest regards,\nGrace Exterior Team`,
+      text: `Dear ${name},
+
+Thank you for contacting us regarding your hail renovation needs. We have received your inquiry and will get back to you shortly.
+
+Best regards,
+Grace Exterior Team`,
     });
 
     // Send notification email to business
     await transporter.sendMail({
-      from: process.env.EMAIL_USER,
-      to: "afnan.sid0@gmail.com",
+      from: `"Grace Exterior" <info@graceexterior.ca>`,
+      to: "info@graceexterior.ca", // Admin Email
       subject: "New Hail Renovation Inquiry",
-      text: `New inquiry received:\n\nName: ${name}\nEmail: ${email}\nHelp Needed: ${help}\nMessage: ${message}`,
+      text: `New inquiry received:
+
+Customer Information:
+- Name: ${name}
+- Email: ${email}
+- Help Needed: ${help}
+- Message: ${message}
+
+Please review and follow up with the customer.`,
     });
 
     return NextResponse.json(
@@ -41,7 +56,7 @@ export async function POST(req: NextRequest) {
   } catch (error) {
     console.error("Error sending email:", error);
     return NextResponse.json(
-      { message: "Failed to send message", error },
+      { message: "Failed to send message. Please try again later." },
       { status: 500 }
     );
   }

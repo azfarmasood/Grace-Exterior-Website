@@ -7,30 +7,42 @@ export async function POST(req: NextRequest) {
 
   try {
     const transporter = nodemailer.createTransport({
-      service: "gmail",
+      host: "mail.privateemail.com", // Namecheap ka SMTP server
+      port: 587, // TLS ke liye 587
+      secure: false, // 465 ke liye true, 587 ke liye false
       auth: {
-        user: process.env.EMAIL_USER,
-        pass: process.env.EMAIL_PASS,
+        user: process.env.EMAIL_USER, // Business email
+        pass: process.env.EMAIL_PASS, // .env file me rakho password
       },
       tls: {
         rejectUnauthorized: false,
       },
     });
 
-    // Send confirmation email to the user
+    // ✅ Send confirmation email to user
     await transporter.sendMail({
-      from: process.env.EMAIL_USER,
+      from: `"Grace Exterior" <${process.env.EMAIL_USER}>`, // ✅ Fixing syntax
       to: email,
       subject: "Thank You for Contacting Grace Exterior",
-      text: `Dear ${name},\n\nThank you for reaching out to Grace Exterior. We have received your inquiry and will get back to you shortly.\n\nBest regards,\nGrace Exterior Team`,
+      text: `Dear ${name},
+
+Thank you for reaching out to Grace Exterior. We have received your inquiry and will get back to you shortly.
+
+Best regards,
+Grace Exterior Team`,
     });
 
-    // Send notification email to business
+    // ✅ Send notification email to Admin (Correct email: `info@graceexterior.ca`)
     await transporter.sendMail({
-      from: process.env.EMAIL_USER,
-      to: "afnan.sid0@gmail.com",
+      from: `"Grace Exterior" <${process.env.EMAIL_USER}>`, // ✅ Fixing syntax
+      to: "info@graceexterior.ca", // ✅ Sending to correct admin email
       subject: "New Contact Form Submission",
-      text: `New contact form submission received:\n\nName: ${name}\nEmail: ${email}\nHelp Needed: ${help}\nMessage: ${message}`,
+      text: `New contact form submission received:
+
+Name: ${name}
+Email: ${email}
+Help Needed: ${help}
+Message: ${message}`,
     });
 
     return NextResponse.json(
@@ -39,11 +51,11 @@ export async function POST(req: NextRequest) {
     );
   } catch (error: unknown) {
     console.error("Error sending email:", error);
-    const errorMessage = error instanceof Error ? error.message : "Failed to send message. Please try again later.";
-    return NextResponse.json(
-      { message: errorMessage },
-      { status: 500 }
-    );
+    const errorMessage =
+      error instanceof Error
+        ? error.message
+        : "Failed to send message. Please try again later.";
+    return NextResponse.json({ message: errorMessage }, { status: 500 });
   }
 }
 
