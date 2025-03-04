@@ -1,7 +1,13 @@
 import FeaturedTestimonial from "./client/WhatOurClientSayClient/FeatureTestmonialClient";
 import TestimonialCard from "./client/WhatOurClientSayClient/TestimonialCaard";
 
-const testimonials = [
+interface Testimonial {
+  title: string;
+  content: string;
+  delay: number;
+}
+
+const testimonials: Testimonial[] = [
   {
     title: "Exceptional Stucco Work",
     content: "Grace Exterior's craftsmanship is unmatched. Their attention to detail and expertise in stucco application has completely transformed our home's appearance. The team was professional and efficient throughout the entire process.",

@@ -15,7 +15,7 @@ const HeroContent = () => {
           className="w-1 bg-[#E31E24]"
         />
         <AnimatedText
-          text="Welcome to Grace Contracting & Exterior"
+          text="Welcome to Grace Stucco & Exterior"
           className="text-white uppercase lg:text-lg text-[12.5px] tracking-[4px] font-bold text-left"
           delay={0.3}
         />
@@ -30,7 +30,7 @@ const HeroContent = () => {
         >
           Your Trusted Partner for{" "}
           <span className="text-white">
-            Contracting & Exterior Solutions
+            Stucco & Exterior Solutions
           </span>
         </motion.h1>
       </div>

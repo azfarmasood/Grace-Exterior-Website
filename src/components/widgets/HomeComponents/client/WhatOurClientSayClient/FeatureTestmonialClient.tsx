@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Quote } from "lucide-react";
-import WhatOurClientsSayImage from "@/public/Images/HomeSectionImages/WhatOurClientSay/WhatOurClientSay.jpeg";
+import WhatOurClientsSayImage from "@/public/Images/HomeSectionImages/WhatOurClientSay/HeroImage.jpg";
 
 const FeaturedTestimonial = () => {
   return (
