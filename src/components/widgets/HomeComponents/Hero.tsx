@@ -1,4 +1,4 @@
-import HeroImage from "@/public/Images/HomeSectionImages/HeroSectionImages/Hero2.jpg";
+import HeroImage from "../../../../public/Images/HomeSectionImages/HeroSectionImages/Hero4.jpeg";
 import AnimatedOverlay from "./client/HeroClient/AnimatedOverlayClient";
 import HeroContent from "./client/HeroClient/HeroContentClient";
 
@@ -9,7 +9,7 @@ const HeroSection = () => {
         style={{
           backgroundImage: `url(${HeroImage.src})`,
         }}
-        className="relative md:bg-[left] bg-[top] bg-cover h-screen w-full mx-0"
+        className="relative md:bg-[left_bottom] bg-[bottom] bg-cover h-screen w-full mx-0"
       >
         <AnimatedOverlay />
 

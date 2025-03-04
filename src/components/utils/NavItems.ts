@@ -16,6 +16,10 @@ export const serviceItems: MenuItem[] = [
             href: "/stucco"
         },
         {
+          text: "Hardy Service",
+          href: "/hardy"
+        },
+        {
             text: "Vinyl Siding",
             href: "/vinyl-siding"
         }, 
@@ -31,10 +35,6 @@ export const serviceItems: MenuItem[] = [
           text: "Eavestrough",
           href: "/eavestrough"
         },
-        {
-          text: "Hardy",
-          href: "/hardy"
-        }
     ]
   },
 ]; 
