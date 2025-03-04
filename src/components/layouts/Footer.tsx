@@ -54,9 +54,9 @@ const Footer = () => {
             <ul className="space-y-2">
               {[
                 { text: "Home", href: "/" },
-                { text: "About Us", href: "/about" },
-                { text: "Contact Us", href: "/contact" },
-                { text: "Get a Quote", href: "/quote" },
+                { text: "Hail Renovation", href: "/hail-renovation" },
+                { text: "Contact Us", href: "/contact-us" },
+                { text: "Get a Quote", href: "/get-a-quote" },
               ].map((link, index) => (
                 <FooterLink
                   key={link.href}
@@ -78,7 +78,7 @@ const Footer = () => {
               {[
                 { text: "Stucco", href: "/stucco" },
                 { text: "Exterior Renovation", href: "/exterior" },
-                { text: "Hardy Board", href: "/hardy-board" },
+                { text: "Hardy Board", href: "/hardy" },
                 { text: "Vinyl Siding", href: "/vinyl-siding" },
                 { text: "Smart Board", href: "/smart-board" },
                 { text: "Soffit & Fascia", href: "/soffit-fascia" },
