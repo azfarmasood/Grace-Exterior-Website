@@ -31,7 +31,7 @@ const Footer = () => {
           {/* Visit Us */}
           <div className="space-y-8">
             <h4 className="text-2xl font-semibold text-[#E31E24]">Visit Us</h4>
-            <p className="text-gray-600">Calgary, Canada</p>
+            <p className="text-gray-600">93 martinview close NE. Calgary Alberta. T3J 2R8</p>
 
             <h4 className="text-2xl font-semibold text-[#E31E24]">
               Contact Us
