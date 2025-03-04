@@ -71,7 +71,7 @@ const GallerySection = () => {
           <div className="items-center flex-col justify-center w-full max-w-[71.25rem] gap-5">
             <div className="h-full -mt-5 w-full">
               <div className="h-1 w-full flex">
-                <span className="border-t-sky-800 border-t-4 h-1 mr-auto w-20 md:w-60 flex border-solid"></span>
+                <span className="border-t-[#E31E24] border-t-4 h-1 mr-auto w-20 md:w-40 flex border-solid"></span>
               </div>
             </div>
           </div>

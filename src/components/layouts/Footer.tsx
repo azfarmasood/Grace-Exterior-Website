@@ -20,9 +20,10 @@ const Footer = () => {
               />
             </div>
             <p className="text-gray-600 max-w-md">
-              At Grace Exterior, we specialize in transforming homes with expert stucco application 
-              and exterior renovations. Our commitment to quality and attention to detail ensures 
-              your property stands out with elegance and durability.
+              At Grace Exterior, we specialize in transforming homes with expert
+              stucco application and exterior renovations. Our commitment to
+              quality and attention to detail ensures your property stands out
+              with elegance and durability.
             </p>
             <SocialIcons />
           </div>
@@ -31,29 +32,37 @@ const Footer = () => {
           <div className="space-y-8">
             <h4 className="text-2xl font-semibold text-[#E31E24]">Visit Us</h4>
             <p className="text-gray-600">Calgary, Canada</p>
-            
-            <h4 className="text-2xl font-semibold text-[#E31E24]">Contact Us</h4>
+
+            <h4 className="text-2xl font-semibold text-[#E31E24]">
+              Contact Us
+            </h4>
             <ul className="space-y-2">
               <FooterLink href="tel:+15878322945" delay={0.1}>
-                  +1 587 832 2945
+                +1 403-973-9075
               </FooterLink>
               <FooterLink href="mailto:info@graceexterior.ca" delay={0.2}>
-                info@graceexterior.ca
+                info@graceexterior.com
               </FooterLink>
             </ul>
           </div>
 
           {/* Explore */}
           <div>
-            <h4 className="text-2xl font-semibold mb-8 text-[#E31E24]">Explore</h4>
+            <h4 className="text-2xl font-semibold mb-8 text-[#E31E24]">
+              Explore
+            </h4>
             <ul className="space-y-2">
               {[
-                { text: 'Home', href: '/' },
-                { text: 'About Us', href: '/about' },
-                { text: 'Contact Us', href: '/contact' },
-                { text: 'Get a Quote', href: '/quote' }
+                { text: "Home", href: "/" },
+                { text: "About Us", href: "/about" },
+                { text: "Contact Us", href: "/contact" },
+                { text: "Get a Quote", href: "/quote" },
               ].map((link, index) => (
-                <FooterLink key={link.href} href={link.href} delay={index * 0.1}>
+                <FooterLink
+                  key={link.href}
+                  href={link.href}
+                  delay={index * 0.1}
+                >
                   {link.text}
                 </FooterLink>
               ))}
@@ -62,18 +71,24 @@ const Footer = () => {
 
           {/* Our Services */}
           <div>
-            <h4 className="text-2xl font-semibold mb-8 text-[#E31E24]">Our Services</h4>
+            <h4 className="text-2xl font-semibold mb-8 text-[#E31E24]">
+              Our Services
+            </h4>
             <ul className="space-y-2">
               {[
-                { text: 'Stucco', href: '/stucco' },
-                { text: 'Exterior Renovation', href: '/exterior' },
-                { text: 'Hardy Board', href: '/hardy-board' },
-                { text: 'Vinyl Siding', href: '/vinyl-siding' },
-                { text: 'Smart Board', href: '/smart-board' },
-                { text: 'Soffit & Fascia', href: '/soffit-fascia' },
-                { text: 'Eavestrough', href: '/eavestrough' }
+                { text: "Stucco", href: "/stucco" },
+                { text: "Exterior Renovation", href: "/exterior" },
+                { text: "Hardy Board", href: "/hardy-board" },
+                { text: "Vinyl Siding", href: "/vinyl-siding" },
+                { text: "Smart Board", href: "/smart-board" },
+                { text: "Soffit & Fascia", href: "/soffit-fascia" },
+                { text: "Eavestrough", href: "/eavestrough" },
               ].map((service, index) => (
-                <FooterLink key={service.href} href={service.href} delay={index * 0.1}>
+                <FooterLink
+                  key={service.href}
+                  href={service.href}
+                  delay={index * 0.1}
+                >
                   {service.text}
                 </FooterLink>
               ))}
