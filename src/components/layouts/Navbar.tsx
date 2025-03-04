@@ -28,7 +28,7 @@ const Navbar = () => {
               </li>
               <li className="relative group">
                 <div className="flex items-center gap-1 cursor-pointer hover:text-[#E31E24] transition-colors duration-300">
-                  <span>Services</span>
+                  <span className="font-bold">Services</span>
                   <ChevronDown className="w-4 h-4 cursor-pointer"/>
                 </div>
                 <div className="absolute top-full left-0 bg-transparent mt-7 group-hover:bg-white min-w-56 shadow-md z-20 max-h-0 overflow-hidden group-hover:max-h-[300px] group-hover:overflow-visible duration-1000">
@@ -42,7 +42,7 @@ const Navbar = () => {
                           
                           {item.text === "Exterior" && (
                             <div className="flex items-center gap-2 relative group/exterior mt-6 cursor-pointer">
-                              <Link href="/exterior" className="hover:text-[#E31E24] text-base transition-colors duration-300">Exterior</Link>
+                              <Link href="/exterior" className="hover:text-[#E31E24] text-lg transition-colors duration-300">Exterior</Link>
                               <ChevronDown className="w-4 h-4"/>
                               <div className="absolute shadow-md group-hover/exterior:block left-48 -top-5 pt-3 pb-8 bg-transparent group-hover/exterior:bg-white min-w-48 z-30  ml-2 max-h-0 overflow-hidden group-hover/exterior:max-h-[320px] group-hover/exterior:overflow-visible opacity-0 group-hover/exterior:opacity-100 duration-1000">
                                 <ul className="opacity-0 group-hover/exterior:opacity-100 space-y-6 py-3 px-5 transition-opacity duration-500 delay-100">

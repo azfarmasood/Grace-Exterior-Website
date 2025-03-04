@@ -100,7 +100,7 @@ const Footer = () => {
         <div className="border-t border-[#E31E24]/20 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 py-4">
             <p className="text-sm text-gray-600">
-              Copyright © 2024 Grace Exterior, All rights reserved.
+              Copyright © 2025 Grace Exterior, All rights reserved.
             </p>
             <p className="text-sm text-gray-600">
               Powered by{" "}

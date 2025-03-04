@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import WhyChooseUsImage from "@/public/Images/HomeSectionImages/WhyChooseUsImage/Singh-Exterior.jpeg";
+import WhyChooseUsImage from "../../../../../../public/Images/DynamicGalleryProductImages/image (7).jpeg";
 
 const FeatureItem = ({ icon, title, description }: { icon: React.ReactNode; title: string; description: string }) => {
   return (

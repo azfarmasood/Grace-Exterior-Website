@@ -88,7 +88,7 @@ const HailRenovationForm = () => {
             onChange={handleChange}
             placeholder="Name"
             required
-            className="w-full px-3 sm:px-4 py-2 sm:py-3 rounded-md bg-white border-2 border-stone-950/20 focus:border-sky-800 focus:outline-none transition-colors"
+            className="w-full px-3 sm:px-4 py-2 sm:py-3 rounded-md bg-white border-2 border-stone-950/20 focus:border-[#E31E24] focus:outline-none transition-colors"
           />
         </div>
         <div>
@@ -102,7 +102,7 @@ const HailRenovationForm = () => {
             onChange={handleChange}
             placeholder="Email"
             required
-            className="w-full px-3 sm:px-4 py-2 sm:py-3 rounded-md bg-white border-2 border-stone-950/20 focus:border-sky-800 focus:outline-none transition-colors"
+            className="w-full px-3 sm:px-4 py-2 sm:py-3 rounded-md bg-white border-2 border-stone-950/20 focus:border-[#E31E24] focus:outline-none transition-colors"
           />
         </div>
         <div>
@@ -116,7 +116,7 @@ const HailRenovationForm = () => {
             onChange={handleChange}
             placeholder="How can we help you?"
             required
-            className="w-full px-3 sm:px-4 py-2 sm:py-3 rounded-md bg-white border-2 border-stone-950/20 focus:border-sky-800 focus:outline-none transition-colors"
+            className="w-full px-3 sm:px-4 py-2 sm:py-3 rounded-md bg-white border-2 border-stone-950/20 focus:border-[#E31E24] focus:outline-none transition-colors"
           />
         </div>
         <div>
@@ -130,16 +130,16 @@ const HailRenovationForm = () => {
             placeholder="Your message"
             required
             rows={4}
-            className="w-full px-3 sm:px-4 py-2 sm:py-3 rounded-md bg-white border-2 border-stone-950/20 focus:border-sky-800 focus:outline-none transition-colors resize-y"
+            className="w-full px-3 sm:px-4 py-2 sm:py-3 rounded-md bg-white border-2 border-stone-950/20 focus:border-[#E31E24] focus:outline-none transition-colors resize-y"
           />
         </div>
         <button
           type="submit"
           disabled={status.isSubmitting}
-          className={`w-full bg-sky-800 text-white font-semibold py-3 px-6 rounded-md uppercase tracking-wider transition-colors ${
+          className={`w-full bg-[#E31E24] text-white font-semibold py-3 px-6 rounded-md uppercase tracking-wider transition-colors ${
             status.isSubmitting
               ? "opacity-70 cursor-not-allowed"
-              : "hover:bg-sky-900"
+              : "hover:bg-[#b81218]"
           }`}
         >
           {status.isSubmitting ? "Sending..." : "Send"}
