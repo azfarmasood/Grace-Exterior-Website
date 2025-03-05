@@ -7,6 +7,10 @@ import ImageTopStucco1 from "../../../public/Images/ProductsImages/Stucco/ImageT
 import ImageTopStucco2 from "../../../public/Images/ProductsImages/Stucco/ImageTop2.jpeg";
 import ImageTopStucco3 from "../../../public/Images/ProductsImages/Stucco/ImageTop3.jpeg";
 
+import ImageTopHardy1 from "../../../public/Images/ProductsImages/Hardy/ImageTop1.jpeg";
+import ImageTopHardy2 from "../../../public/Images/ProductsImages/Hardy/ImageTop2.jpeg";
+import ImageTopHardy3 from "../../../public/Images/ProductsImages/Hardy/ImageTop3.jpeg";
+
 import Image12 from "../../../public/Images/DynamicGalleryProductImages/image (12).jpeg";
 import Image13 from "../../../public/Images/DynamicGalleryProductImages/image (13).jpeg";
 import Image14 from "../../../public/Images/DynamicGalleryProductImages/image (14).jpeg";
@@ -341,9 +345,9 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
     content1: {
       title: "Premium Hardy Board Installation Calgary",
       description: "Grace Exterior specializes in professional Hardy Board installations that combine superior durability with elegant design. Our Calgary experts deliver lasting protection and beauty for your home's exterior.",
-      image1: Image12.src,
-      image2: Image13.src,
-      image3: Image14.src,
+      image1: ImageTopHardy1.src,
+      image2: ImageTopHardy2.src,
+      image3: ImageTopHardy3.src,
       alt: "Grace Exterior Hardy Board Services Calgary"
     },
     content2: {

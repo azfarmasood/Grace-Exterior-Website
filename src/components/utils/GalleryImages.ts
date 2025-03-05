@@ -25,7 +25,11 @@ import StuccoImage10 from "../../../public/Images/ProductsImages/Stucco/Image10.
 import StuccoImage11 from "../../../public/Images/ProductsImages/Stucco/Image11.jpeg";
 import StuccoImage12 from "../../../public/Images/ProductsImages/Stucco/Image12.jpeg";
 
-
+import ImageHardy1 from "../../../public/Images/ProductsImages/Hardy/Image1.jpeg";
+import ImageHardy3 from "../../../public/Images/ProductsImages/Hardy/Imagesingh1.jpg";
+import ImageHardy4 from "../../../public/Images/ProductsImages/Hardy/Imagesingh2.jpg";
+import ImageHardy5 from "../../../public/Images/ProductsImages/Hardy/Imagesingh3.jpg";
+import ImageHardy6 from "../../../public/Images/ProductsImages/Hardy/Imagesingh4.jpg";
 
 import Image1 from "../../../public/Images/DynamicGalleryProductImages/image (1).jpeg";
 import Image2 from "../../../public/Images/DynamicGalleryProductImages/image (2).jpeg";
@@ -442,27 +446,27 @@ export const images: ImageGallerys[] = [
       },
       {
         id: 4,
-        image: Image20.src,
+        image: ImageHardy1.src,
         alt: "Image 4",
       },
       {
         id: 5,
-        image: Image45.src,
+        image: ImageHardy6.src,
         alt: "Image 5",
       },
       {
         id: 6,
-        image: Image31,
+        image: ImageHardy3.src,
         alt: "Image 6",
       },
       {
         id: 7,
-        image: Image25,
+        image: ImageHardy4.src,
         alt: "Image 7",
       },
       {
         id: 8,
-        image: Image2,
+        image: ImageHardy5.src,
         alt: "Image 8",
       },
     ],
