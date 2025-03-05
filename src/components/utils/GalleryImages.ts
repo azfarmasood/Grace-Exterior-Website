@@ -25,6 +25,7 @@ import StuccoImage10 from "../../../public/Images/ProductsImages/Stucco/Image10.
 import StuccoImage11 from "../../../public/Images/ProductsImages/Stucco/Image11.jpeg";
 import StuccoImage12 from "../../../public/Images/ProductsImages/Stucco/Image12.jpeg";
 
+import HardyImageITRack1 from "../../../public/Images/ProductsImages/Hardy/Image1jpg.jpg";
 import ImageHardy1 from "../../../public/Images/ProductsImages/Hardy/Image1.jpeg";
 import ImageHardy3 from "../../../public/Images/ProductsImages/Hardy/Imagesingh1.jpg";
 import ImageHardy4 from "../../../public/Images/ProductsImages/Hardy/Imagesingh2.jpg";
@@ -431,7 +432,7 @@ export const images: ImageGallerys[] = [
     images: [
       {
         id: 1,
-        image: Image17.src,
+        image: HardyImageITRack1.src,
         alt: "Image 1",
       },
       {
