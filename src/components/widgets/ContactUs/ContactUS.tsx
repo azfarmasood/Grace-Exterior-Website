@@ -88,7 +88,7 @@ const ContactUSSection = () => {
                       href="mailto:info@graceexterior.com"
                       className="border-b-2 inline-block border-white hover:border-[#E31E24] transition-colors"
                     >
-                      info@graceexterior.com
+                      info@graceexterior.ca
                     </Link>
                   </div>
                 </div>

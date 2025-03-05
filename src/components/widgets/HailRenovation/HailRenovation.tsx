@@ -87,7 +87,7 @@ const HailRenovationCO = () => {
                 href="mailto:info@graceexterior.com"
                 className="block text-base sm:text-lg font-semibold text-white border-b-2 border-white hover:border-[#E31E24] transition-colors"
               >
-                info@graceexterior.com
+                info@graceexterior.ca
               </Link>
             </div>
           </div>

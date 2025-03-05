@@ -38,6 +38,13 @@ export const ServiceItems: ServiceItemsProps[] = [
         href: "/vinyl-siding",
     },
     {
+        title: "Hardy Board",
+        description: "Experience ultimate durability with our Hardy Board solutions. We provide expert installation of this premium fiber cement siding for lasting beauty and protection.",
+        image: ServiceIcon8,
+        alt: "hardy-image",
+        href: "/hardy",
+    },
+    {
         title: "Smart Board",
         description: "Upgrade your exterior with our expert Smart Board installation. We deliver durable, high-performance siding solutions that enhance your home's appearance and protection.",
         image: ServiceIcon5,
@@ -57,12 +64,5 @@ export const ServiceItems: ServiceItemsProps[] = [
         image: ServiceIcon7,
         alt: "eavestrough-image",
         href: "/eavestrough",
-    },
-    {
-        title: "Hardy Board",
-        description: "Experience ultimate durability with our Hardy Board solutions. We provide expert installation of this premium fiber cement siding for lasting beauty and protection.",
-        image: ServiceIcon8,
-        alt: "hardy-image",
-        href: "/hardy",
     },
 ]

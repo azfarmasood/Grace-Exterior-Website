@@ -41,7 +41,7 @@ const Footer = () => {
                 +1 403-973-9075
               </FooterLink>
               <FooterLink href="mailto:info@graceexterior.ca" delay={0.2}>
-                info@graceexterior.com
+                info@graceexterior.ca
               </FooterLink>
             </ul>
           </div>
