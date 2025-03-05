@@ -1,4 +1,7 @@
 import { DynamicHeroProps } from "@/components/types/DynamicHero";
+import ImageTopRoofing1 from "../../../public/Images/ProductsImages/Roofing/ImageTop1.jpg";
+import ImageTopRoofing2 from "../../../public/Images/ProductsImages/Roofing/ImageTop2.jpg";
+import ImageTopRoofing3 from "../../../public/Images/ProductsImages/Roofing/ImageTop3.jpg";
 import Image12 from "../../../public/Images/DynamicGalleryProductImages/image (12).jpeg";
 import Image13 from "../../../public/Images/DynamicGalleryProductImages/image (13).jpeg";
 import Image14 from "../../../public/Images/DynamicGalleryProductImages/image (14).jpeg";
@@ -9,9 +12,9 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
     content1: {
       title: "Premium Roofing Services Calgary",
       description: "Grace Exterior delivers exceptional roofing solutions that combine superior craftsmanship with lasting durability. Our Calgary-based experts provide comprehensive roofing services designed to protect your home through every season. From precision installations to expert repairs, we ensure your roof maintains its integrity while enhancing your property's value.",
-      image1: Image12.src,
-      image2: Image13.src,
-      image3: Image14.src,
+      image1: ImageTopRoofing1.src,
+      image2: ImageTopRoofing2.src,
+      image3: ImageTopRoofing3.src,
       alt: "Grace Exterior Roofing Services Calgary",
     },
     content2: {

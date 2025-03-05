@@ -1,4 +1,20 @@
 import { ImageGallerys } from "@/components/types/Gallery";
+import RoofImage1 from "../../../public/Images/ProductsImages/Roofing/Image1.jpg";
+import RoofImage2 from "../../../public/Images/ProductsImages/Roofing/Image2.jpg";
+import RoofImage3 from "../../../public/Images/ProductsImages/Roofing/Image3.jpg";
+import RoofImageAR1 from "../../../public/Images/ProductsImages/Roofing/ImageAR1.jpeg";
+import RoofImage4 from "../../../public/Images/ProductsImages/Roofing/Image4.jpg";
+import RoofImage5 from "../../../public/Images/ProductsImages/Roofing/Image5.jpg";
+import RoofImage6 from "../../../public/Images/ProductsImages/Roofing/Image6.jpg";
+import RoofImage7 from "../../../public/Images/ProductsImages/Roofing/Image7.jpg";
+import RoofImage8 from "../../../public/Images/ProductsImages/Roofing/Image8.jpeg";
+import RoofImage9 from "../../../public/Images/ProductsImages/Roofing/Image9.jpeg";
+import RoofImage10 from "../../../public/Images/ProductsImages/Roofing/Image10.jpeg";
+import RoofImage11 from "../../../public/Images/ProductsImages/Roofing/Image11.jpeg";
+
+
+
+
 import Image1 from "../../../public/Images/DynamicGalleryProductImages/image (1).jpeg";
 import Image2 from "../../../public/Images/DynamicGalleryProductImages/image (2).jpeg";
 import Image4 from "../../../public/Images/DynamicGalleryProductImages/image (4).jpeg";
@@ -43,43 +59,63 @@ export const images: ImageGallerys[] = [
     images: [
       {
         id: 1,
-        image: Image1.src,
+        image: RoofImage4.src,
         alt: "Image 1",
       },
       {
         id: 2,
-        image: Image2.src,
+        image: RoofImage5.src,
         alt: "Image 2",
       },
       {
         id: 3,
-        image: Image6.src,
+        image: RoofImage6.src,
         alt: "Image 3",
       },
       {
         id: 4,
-        image: Image19.src,
+        image: RoofImage7.src,
         alt: "Image 4",
       },
       {
         id: 5,
-        image: Image7.src,
+        image: RoofImage8.src,
         alt: "Image 5",
       },
       {
         id: 6,
-        image: Image10.src,
+        image: RoofImage9.src,
         alt: "Image 5",
       },
       {
         id: 7,
-        image: Image17.src,
+        image: RoofImage10.src,
         alt: "Image 6",
       },
       {
         id: 8,
-        image: Image20.src,
+        image: RoofImage11.src,
         alt: "Image 7",
+      },
+      {
+        id: 9,
+        image: RoofImage1.src,
+        alt: "Image 8",
+      },
+      {
+        id: 10,
+        image: RoofImage2.src,
+        alt: "Image 9",
+      },
+      {
+        id: 11,
+        image: RoofImage3.src,
+        alt: "Image 10",
+      },
+      {
+        id: 12,
+        image: RoofImageAR1.src,
+        alt: "Image 11",
       },
     ],
   },

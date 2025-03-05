@@ -1,8 +1,8 @@
 "use client";
 import ReactCompareImage from "react-compare-image";
 import { ChevronsUpDown } from "lucide-react";
-import Image6 from "../../../../../public/Images/DynamicGalleryProductImages/image (6).jpeg"
-import Image9 from "../../../../../public/Images/DynamicGalleryProductImages/image (9).jpeg"
+import Image6 from "../../../../../public/Images/ProductsImages/Roofing/ImageCompare1.jpeg"
+import Image9 from "../../../../../public/Images/ProductsImages/Roofing/ImageCompare2.jpeg"
 
 interface ImageComparasionProps {
   vertical?: boolean;
