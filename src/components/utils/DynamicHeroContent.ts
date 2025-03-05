@@ -11,6 +11,10 @@ import ImageTopHardy1 from "../../../public/Images/ProductsImages/Hardy/ImageTop
 import ImageTopHardy2 from "../../../public/Images/ProductsImages/Hardy/ImageTop2.jpeg";
 import ImageTopHardy3 from "../../../public/Images/ProductsImages/Hardy/ImageTop3.jpeg";
 
+import ImageSiding1 from "../../../public/Images/ProductsImages/Siding/ImageTop1.jpeg";
+import ImageSiding2 from "../../../public/Images/ProductsImages/Siding/ImageTop2.jpeg";
+import ImageSiding3 from "../../../public/Images/ProductsImages/Siding/ImageTop3.jpeg";
+
 import Image12 from "../../../public/Images/DynamicGalleryProductImages/image (12).jpeg";
 import Image13 from "../../../public/Images/DynamicGalleryProductImages/image (13).jpeg";
 import Image14 from "../../../public/Images/DynamicGalleryProductImages/image (14).jpeg";
@@ -158,9 +162,9 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
     content1: {
       title: "Premium Vinyl Siding Installation Calgary",
       description: "Grace Exterior specializes in superior vinyl siding solutions that combine durability with elegant design. Our Calgary-based experts deliver professional installations that enhance your home's energy efficiency while providing lasting protection against Alberta's challenging weather conditions.",
-      image1: Image12.src,
-      image2: Image13.src,
-      image3: Image14.src,
+      image1: ImageSiding1.src,
+      image2: ImageSiding2.src,
+      image3: ImageSiding3.src,
       alt: "Grace Exterior Vinyl Siding Services Calgary"
     },
     content2: {

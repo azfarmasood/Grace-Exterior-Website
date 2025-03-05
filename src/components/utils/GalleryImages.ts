@@ -32,6 +32,10 @@ import ImageHardy4 from "../../../public/Images/ProductsImages/Hardy/Imagesingh2
 import ImageHardy5 from "../../../public/Images/ProductsImages/Hardy/Imagesingh3.jpg";
 import ImageHardy6 from "../../../public/Images/ProductsImages/Hardy/Imagesingh4.jpg";
 
+import ImageSiding2 from "../../../public/Images/ProductsImages/Siding/Image2.jpeg";
+import ImageSiding3 from "../../../public/Images/ProductsImages/Siding/Image3.jpg";
+import ImageSiding5 from "../../../public/Images/ProductsImages/Siding/Image5.jpeg";
+
 import Image1 from "../../../public/Images/DynamicGalleryProductImages/image (1).jpeg";
 import Image2 from "../../../public/Images/DynamicGalleryProductImages/image (2).jpeg";
 import Image4 from "../../../public/Images/DynamicGalleryProductImages/image (4).jpeg";
@@ -257,12 +261,12 @@ export const images: ImageGallerys[] = [
       },
       {
         id: 2,
-        image: Image20.src,
+        image: ImageSiding2.src,
         alt: "Image 2",
       },
       {
         id: 3,
-        image: Image21.src,
+        image: ImageSiding3.src,
         alt: "Image 3",
       },
       {
@@ -272,7 +276,7 @@ export const images: ImageGallerys[] = [
       },
       {
         id: 5,
-        image: Image26.src,
+        image: ImageSiding5.src,
         alt: "Image 5",
       },
       {
