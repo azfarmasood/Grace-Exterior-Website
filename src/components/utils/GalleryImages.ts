@@ -62,11 +62,7 @@ import Image8 from "../../../public/Images/DynamicGalleryProductImages/image (8)
 import Image10 from "../../../public/Images/DynamicGalleryProductImages/image (10).jpeg";
 import Image11 from "../../../public/Images/DynamicGalleryProductImages/image (11).jpeg";
 import Image12 from "../../../public/Images/DynamicGalleryProductImages/image (12).jpeg";
-// import Image14 from "../../../public/Images/DynamicGalleryProductImages/image (14).jpeg";
-// import Image15 from "../../../public/Images/DynamicGalleryProductImages/image (15).jpeg";
-// import Image16 from "../../../public/Images/DynamicGalleryProductImages/image (16).jpeg";
 import Image17 from "../../../public/Images/DynamicGalleryProductImages/image (17).jpeg";
-// import Image18 from "../../../public/Images/DynamicGalleryProductImages/image (18).jpeg";
 import Image19 from "../../../public/Images/DynamicGalleryProductImages/image (19).jpeg";
 import Image20 from "../../../public/Images/DynamicGalleryProductImages/image (20).jpeg";
 import Image21 from "../../../public/Images/DynamicGalleryProductImages/image (21).jpeg";
@@ -83,10 +79,8 @@ import Image33 from "../../../public/Images/DynamicGalleryProductImages/image (3
 import Image35 from "../../../public/Images/DynamicGalleryProductImages/image (35).jpeg";
 import Image37 from "../../../public/Images/DynamicGalleryProductImages/image (37).jpeg";
 import Image38 from "../../../public/Images/DynamicGalleryProductImages/image (38).jpeg";
-// import Image41 from "../../../public/Images/DynamicGalleryProductImages/image (41).jpeg";
 import Image42 from "../../../public/Images/DynamicGalleryProductImages/image (42).jpeg";
 import Image45 from "../../../public/Images/DynamicGalleryProductImages/image (45).jpeg";
-// import Image48 from "../../../public/Images/DynamicGalleryProductImages/image (48).jpeg";
 import Image49 from "../../../public/Images/DynamicGalleryProductImages/image (49).jpeg";
 
 export const images: ImageGallerys[] = [
@@ -556,7 +550,7 @@ export const images: ImageGallerys[] = [
       },
       {
         id: 13,
-        image: Image29.src,
+        image: Image38.src,
         alt: "Image 13",
       },
       {
