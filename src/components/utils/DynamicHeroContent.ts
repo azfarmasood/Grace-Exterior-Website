@@ -15,6 +15,10 @@ import ImageSiding1 from "../../../public/Images/ProductsImages/Siding/ImageTop1
 import ImageSiding2 from "../../../public/Images/ProductsImages/Siding/ImageTop2.jpeg";
 import ImageSiding3 from "../../../public/Images/ProductsImages/Siding/ImageTop3.jpeg";
 
+import ImageSmartBoard1 from "../../../public/Images/ProductsImages/Smartboard/ImageTop1.jpeg";
+import ImageSmartBoard2 from "../../../public/Images/ProductsImages/Smartboard/ImageTop2.jpeg";
+import ImageSmartBoard3 from "../../../public/Images/ProductsImages/Smartboard/ImageTop3.jpeg";
+
 import Image12 from "../../../public/Images/DynamicGalleryProductImages/image (12).jpeg";
 import Image13 from "../../../public/Images/DynamicGalleryProductImages/image (13).jpeg";
 import Image14 from "../../../public/Images/DynamicGalleryProductImages/image (14).jpeg";
@@ -211,9 +215,9 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
     content1: {
       title: "Advanced Smart Board Solutions Calgary",
       description: "Grace Exterior leads Calgary's Smart Board installation services with cutting-edge expertise and precision craftsmanship. Our innovative approach combines modern technology with superior installation techniques to deliver durable, aesthetically pleasing exteriors that stand the test of time.",
-      image1: Image12.src,
-      image2: Image13.src,
-      image3: Image14.src,
+      image1: ImageSmartBoard1.src,
+      image2: ImageSmartBoard2.src,
+      image3: ImageSmartBoard3.src,
       alt: "Grace Exterior Smart Board Services Calgary"
     },
     content2: {

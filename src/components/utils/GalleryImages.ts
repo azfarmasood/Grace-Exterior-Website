@@ -36,6 +36,15 @@ import ImageSiding2 from "../../../public/Images/ProductsImages/Siding/Image2.jp
 import ImageSiding3 from "../../../public/Images/ProductsImages/Siding/Image3.jpg";
 import ImageSiding5 from "../../../public/Images/ProductsImages/Siding/Image5.jpeg";
 
+
+import ImageSingh1 from "../../../public/Images/ProductsImages/Smartboard/ImageSing1.jpg";
+import ImageSingh2 from "../../../public/Images/ProductsImages/Smartboard/ImageSing2.jpg";
+import ImageSmartBoard4 from "../../../public/Images/ProductsImages/Smartboard/Image4.jpeg";
+import ImageSmartBoard5 from "../../../public/Images/ProductsImages/Smartboard/image5.jpeg";
+import ImageSmartBoard6 from "../../../public/Images/ProductsImages/Smartboard/image6.jpeg";
+import ImageSmartBoard7 from "../../../public/Images/ProductsImages/Smartboard/image7.jpeg";
+import ImageSmartBoard8 from "../../../public/Images/ProductsImages/Smartboard/image.jpeg";
+
 import Image1 from "../../../public/Images/DynamicGalleryProductImages/image (1).jpeg";
 import Image2 from "../../../public/Images/DynamicGalleryProductImages/image (2).jpeg";
 import Image4 from "../../../public/Images/DynamicGalleryProductImages/image (4).jpeg";
@@ -68,10 +77,10 @@ import Image35 from "../../../public/Images/DynamicGalleryProductImages/image (3
 import Image36 from "../../../public/Images/DynamicGalleryProductImages/image (36).jpeg";
 import Image37 from "../../../public/Images/DynamicGalleryProductImages/image (37).jpeg";
 import Image38 from "../../../public/Images/DynamicGalleryProductImages/image (38).jpeg";
-import Image41 from "../../../public/Images/DynamicGalleryProductImages/image (41).jpeg";
+// import Image41 from "../../../public/Images/DynamicGalleryProductImages/image (41).jpeg";
 import Image42 from "../../../public/Images/DynamicGalleryProductImages/image (42).jpeg";
 import Image45 from "../../../public/Images/DynamicGalleryProductImages/image (45).jpeg";
-import Image48 from "../../../public/Images/DynamicGalleryProductImages/image (48).jpeg";
+// import Image48 from "../../../public/Images/DynamicGalleryProductImages/image (48).jpeg";
 import Image49 from "../../../public/Images/DynamicGalleryProductImages/image (49).jpeg";
 
 export const images: ImageGallerys[] = [
@@ -301,12 +310,12 @@ export const images: ImageGallerys[] = [
     images: [
       {
         id: 1,
-        image: Image8.src,
+        image: ImageSingh1.src,
         alt: "Image 1",
       },
       {
         id: 2,
-        image: Image48.src,
+        image: ImageSingh2.src,
         alt: "Image 2",
       },
       {
@@ -316,27 +325,27 @@ export const images: ImageGallerys[] = [
       },
       {
         id: 4,
-        image: Image20.src,
+        image: ImageSmartBoard4.src,
         alt: "Image 4",
       },
       {
         id: 5,
-        image: Image21.src,
+        image: ImageSmartBoard5.src,
         alt: "Image 5",
       },
       {
         id: 6,
-        image: Image45.src,
+        image: ImageSmartBoard6.src,
         alt: "Image 6",
       },
       {
         id: 7,
-        image: Image23.src,
+        image: ImageSmartBoard7.src,
         alt: "Image 7",
       },
       {
         id: 8,
-        image: Image41.src,
+        image: ImageSmartBoard8.src,
         alt: "Image 8",
       },
     ],
