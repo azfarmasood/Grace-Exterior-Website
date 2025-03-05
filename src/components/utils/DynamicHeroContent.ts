@@ -2,6 +2,11 @@ import { DynamicHeroProps } from "@/components/types/DynamicHero";
 import ImageTopRoofing1 from "../../../public/Images/ProductsImages/Roofing/ImageTop1.jpg";
 import ImageTopRoofing2 from "../../../public/Images/ProductsImages/Roofing/ImageTop2.jpg";
 import ImageTopRoofing3 from "../../../public/Images/ProductsImages/Roofing/ImageTop3.jpg";
+
+import ImageTopStucco1 from "../../../public/Images/ProductsImages/Stucco/ImageTop1.jpeg";
+import ImageTopStucco2 from "../../../public/Images/ProductsImages/Stucco/ImageTop2.jpeg";
+import ImageTopStucco3 from "../../../public/Images/ProductsImages/Stucco/ImageTop3.jpeg";
+
 import Image12 from "../../../public/Images/DynamicGalleryProductImages/image (12).jpeg";
 import Image13 from "../../../public/Images/DynamicGalleryProductImages/image (13).jpeg";
 import Image14 from "../../../public/Images/DynamicGalleryProductImages/image (14).jpeg";
@@ -105,9 +110,9 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
     content1: {
       title: "Premium Stucco Services in Calgary",
       description: "Grace Exterior leads Calgary's stucco industry with innovative applications and superior craftsmanship. Our expert team combines traditional techniques with modern technology to deliver stunning, weather-resistant stucco finishes that enhance your property's value and curb appeal.",
-      image1: Image12.src,
-      image2: Image13.src,
-      image3: Image14.src,
+      image1: ImageTopStucco1.src,
+      image2: ImageTopStucco2.src,
+      image3: ImageTopStucco3.src,
       alt: "Grace Exterior Stucco Services Calgary",
     },
     content2: {

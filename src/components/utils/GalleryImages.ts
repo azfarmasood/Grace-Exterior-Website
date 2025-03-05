@@ -12,6 +12,18 @@ import RoofImage9 from "../../../public/Images/ProductsImages/Roofing/Image9.jpe
 import RoofImage10 from "../../../public/Images/ProductsImages/Roofing/Image10.jpeg";
 import RoofImage11 from "../../../public/Images/ProductsImages/Roofing/Image11.jpeg";
 
+import StuccoImage1 from "../../../public/Images/ProductsImages/Stucco/Image1.jpeg";
+import StuccoImage2 from "../../../public/Images/ProductsImages/Stucco/Image2.jpeg";
+import StuccoImage3 from "../../../public/Images/ProductsImages/Stucco/Image3.jpeg";
+import StuccoImage4 from "../../../public/Images/ProductsImages/Stucco/Image4.jpeg";
+import StuccoImage5 from "../../../public/Images/ProductsImages/Stucco/Image5.jpeg";
+import StuccoImage6 from "../../../public/Images/ProductsImages/Stucco/Image6.jpg";
+import StuccoImage7 from "../../../public/Images/ProductsImages/Stucco/Image7.jpg";
+import StuccoImage8 from "../../../public/Images/ProductsImages/Stucco/Image8.jpg";
+import StuccoImage9 from "../../../public/Images/ProductsImages/Stucco/Image9.jpeg";
+import StuccoImage10 from "../../../public/Images/ProductsImages/Stucco/Image10.jpeg";
+import StuccoImage11 from "../../../public/Images/ProductsImages/Stucco/Image11.jpeg";
+import StuccoImage12 from "../../../public/Images/ProductsImages/Stucco/Image12.jpeg";
 
 
 
@@ -25,11 +37,11 @@ import Image8 from "../../../public/Images/DynamicGalleryProductImages/image (8)
 import Image10 from "../../../public/Images/DynamicGalleryProductImages/image (10).jpeg";
 import Image11 from "../../../public/Images/DynamicGalleryProductImages/image (11).jpeg";
 import Image12 from "../../../public/Images/DynamicGalleryProductImages/image (12).jpeg";
-import Image14 from "../../../public/Images/DynamicGalleryProductImages/image (14).jpeg";
-import Image15 from "../../../public/Images/DynamicGalleryProductImages/image (15).jpeg";
-import Image16 from "../../../public/Images/DynamicGalleryProductImages/image (16).jpeg";
+// import Image14 from "../../../public/Images/DynamicGalleryProductImages/image (14).jpeg";
+// import Image15 from "../../../public/Images/DynamicGalleryProductImages/image (15).jpeg";
+// import Image16 from "../../../public/Images/DynamicGalleryProductImages/image (16).jpeg";
 import Image17 from "../../../public/Images/DynamicGalleryProductImages/image (17).jpeg";
-import Image18 from "../../../public/Images/DynamicGalleryProductImages/image (18).jpeg";
+// import Image18 from "../../../public/Images/DynamicGalleryProductImages/image (18).jpeg";
 import Image19 from "../../../public/Images/DynamicGalleryProductImages/image (19).jpeg";
 import Image20 from "../../../public/Images/DynamicGalleryProductImages/image (20).jpeg";
 import Image21 from "../../../public/Images/DynamicGalleryProductImages/image (21).jpeg";
@@ -169,44 +181,64 @@ export const images: ImageGallerys[] = [
     images: [
       {
         id: 1,
-        image: Image4.src,
+        image: StuccoImage1.src,
         alt: "Image 1",
       },
       {
         id: 2,
-        image: Image12.src,
+        image: StuccoImage2.src,
         alt: "Image 2",
       },
       {
         id: 3,
-        image: Image5.src,
+        image: StuccoImage3.src,
         alt: "Image 3",
       },
       {
         id: 4,
-        image: Image11.src,
+        image: StuccoImage4.src,
         alt: "Image 4",
       },
       {
         id: 5,
-        image: Image14.src,
+        image: StuccoImage5.src,
         alt: "Image 5",
       },
       {
         id: 6,
-        image: Image15.src,
+        image: StuccoImage6.src,
         alt: "Image 6",
       },
 
       {
         id: 7,
-        image: Image16.src,
+        image: StuccoImage7.src,
         alt: "Image 7",
       },
       {
         id: 8,
-        image: Image18.src,
+        image: StuccoImage8.src,
         alt: "Image 8",
+      },
+      {
+        id: 9,
+        image: StuccoImage9.src,
+        alt: "Image 9",
+      },
+      {
+        id: 10,
+        image: StuccoImage10.src,
+        alt: "Image 10",
+      },
+      {
+        id: 11,
+        image: StuccoImage11.src,
+        alt: "Image 11",
+      },
+      {
+        id: 12,
+        image: StuccoImage12.src,
+        alt: "Image 12",
       },
     ],
   },
