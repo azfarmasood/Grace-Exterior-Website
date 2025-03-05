@@ -23,7 +23,7 @@ const ContactUSSection = () => {
           style={{
             backgroundImage: `url(${Hero.src})`,
             backgroundSize: "cover",
-            backgroundPosition: "center",
+            backgroundPosition: "top",
             backgroundRepeat: "no-repeat",
             width: "100%",
             position: "relative",

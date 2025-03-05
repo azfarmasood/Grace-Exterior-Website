@@ -19,6 +19,14 @@ import ImageSmartBoard1 from "../../../public/Images/ProductsImages/Smartboard/I
 import ImageSmartBoard2 from "../../../public/Images/ProductsImages/Smartboard/ImageTop2.jpeg";
 import ImageSmartBoard3 from "../../../public/Images/ProductsImages/Smartboard/ImageTop3.jpeg";
 
+import ImageSoffit1 from "../../../public/Images/ProductsImages/soffit-fesica/ImageTop1.jpg";
+import ImageSoffit2 from "../../../public/Images/ProductsImages/soffit-fesica/ImageTop2.jpg";
+import ImageSoffit3 from "../../../public/Images/ProductsImages/soffit-fesica/ImageTop3.jpg";
+
+import EvasthroughTop1Image1 from "../../../public/Images/ProductsImages/Evasthrough/ImageTop1.jpg";
+import EvasthroughTop1Image2 from "../../../public/Images/ProductsImages/Evasthrough/ImageTop2.jpg";
+import EvasthroughTop1Image3 from "../../../public/Images/ProductsImages/Evasthrough/ImageTop3.jpg";
+
 import Image12 from "../../../public/Images/DynamicGalleryProductImages/image (12).jpeg";
 import Image13 from "../../../public/Images/DynamicGalleryProductImages/image (13).jpeg";
 import Image14 from "../../../public/Images/DynamicGalleryProductImages/image (14).jpeg";
@@ -261,9 +269,9 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
     content1: {
       title: "Expert Soffit & Fascia Services Calgary",
       description: "Grace Exterior delivers professional soffit and fascia solutions that protect and beautify your home's exterior. Our Calgary-based experts ensure proper ventilation and moisture protection while enhancing your property's architectural details.",
-      image1: Image12.src,
-      image2: Image13.src,
-      image3: Image14.src,
+      image1: ImageSoffit1.src,
+      image2: ImageSoffit2.src,
+      image3: ImageSoffit3.src,
       alt: "Grace Exterior Soffit and Fascia Services Calgary"
     },
     content2: {
@@ -307,9 +315,9 @@ export const DynamicHeroContent: DynamicHeroProps[] = [
     content1: {
       title: "Professional Eavestrough Services Calgary",
       description: "Grace Exterior provides expert eavestrough solutions that effectively manage water drainage while protecting your home's foundation. Our Calgary-focused services ensure your property remains protected through all seasons.",
-      image1: Image12.src,
-      image2: Image13.src,
-      image3: Image14.src,
+      image1: EvasthroughTop1Image1.src,
+      image2: EvasthroughTop1Image2.src,
+      image3: EvasthroughTop1Image3.src,
       alt: "Grace Exterior Eavestrough Services Calgary"
     },
     content2: {

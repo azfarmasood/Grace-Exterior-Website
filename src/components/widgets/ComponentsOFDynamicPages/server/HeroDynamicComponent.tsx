@@ -3,6 +3,8 @@ import { DynamicHeroContent } from "@/components/utils/DynamicHeroContent";
 import { FullContentProps } from "@/components/types/DynamicHero";
 import { GoDotFill } from "react-icons/go";
 import Image from "next/image";
+import Image6 from "../../../../../public/Images/ProductsImages/Roofing/ImageCompare1.jpeg"
+import Image9 from "../../../../../public/Images/ProductsImages/Roofing/ImageCompare2.jpeg"
 
 const HeroDynamicComponent = ({
   pages,
@@ -97,7 +99,7 @@ const HeroDynamicComponent = ({
           </div>
           {isImageComparasionAvailable && (
             <div className="mt-8 flex justify-center">
-              <ImageComparasion vertical={true} />
+              <ImageComparasion vertical={true} Image1={Image6.src} Image2={Image9.src} />
             </div>
           )}
         </div>

@@ -45,6 +45,13 @@ import ImageSmartBoard6 from "../../../public/Images/ProductsImages/Smartboard/i
 import ImageSmartBoard7 from "../../../public/Images/ProductsImages/Smartboard/image7.jpeg";
 import ImageSmartBoard8 from "../../../public/Images/ProductsImages/Smartboard/image.jpeg";
 
+import ImageSoffit1 from "../../../public/Images/ProductsImages/soffit-fesica/Image1.jpg";
+
+import EavestroughImage1 from "../../../public/Images/ProductsImages/Evasthrough/Image1.jpeg";
+import EavestroughImage2 from "../../../public/Images/ProductsImages/Evasthrough/Image2.jpeg";
+import EavestroughImage3 from "../../../public/Images/ProductsImages/Evasthrough/image3.jpeg";
+import EavestroughImage4 from "../../../public/Images/ProductsImages/Evasthrough/Image4.jpeg";
+
 import Image1 from "../../../public/Images/DynamicGalleryProductImages/image (1).jpeg";
 import Image2 from "../../../public/Images/DynamicGalleryProductImages/image (2).jpeg";
 import Image4 from "../../../public/Images/DynamicGalleryProductImages/image (4).jpeg";
@@ -74,7 +81,6 @@ import Image30 from "../../../public/Images/DynamicGalleryProductImages/image (3
 import Image31 from "../../../public/Images/DynamicGalleryProductImages/image (31).jpeg";
 import Image33 from "../../../public/Images/DynamicGalleryProductImages/image (33).jpeg";
 import Image35 from "../../../public/Images/DynamicGalleryProductImages/image (35).jpeg";
-import Image36 from "../../../public/Images/DynamicGalleryProductImages/image (36).jpeg";
 import Image37 from "../../../public/Images/DynamicGalleryProductImages/image (37).jpeg";
 import Image38 from "../../../public/Images/DynamicGalleryProductImages/image (38).jpeg";
 // import Image41 from "../../../public/Images/DynamicGalleryProductImages/image (41).jpeg";
@@ -380,7 +386,7 @@ export const images: ImageGallerys[] = [
       },
       {
         id: 6,
-        image: Image25.src,
+        image: ImageSoffit1.src,
         alt: "Image 6",
       },
       {
@@ -400,12 +406,12 @@ export const images: ImageGallerys[] = [
     images: [
       {
         id: 1,
-        image: Image24.src,
+        image: EavestroughImage1.src,
         alt: "Image 1",
       },
       {
         id: 2,
-        image: Image25.src,
+        image: EavestroughImage2.src,
         alt: "Image 2",
       },
       {
@@ -415,12 +421,12 @@ export const images: ImageGallerys[] = [
       },
       {
         id: 4,
-        image: Image36,
+        image: EavestroughImage3.src,
         alt: "Image 4",
       },
       {
         id: 5,
-        image: Image2.src,
+        image: EavestroughImage4.src,
         alt: "Image 5",
       },
       {

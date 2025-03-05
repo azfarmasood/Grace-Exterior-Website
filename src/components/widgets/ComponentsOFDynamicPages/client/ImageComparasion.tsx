@@ -1,19 +1,20 @@
 "use client";
 import ReactCompareImage from "react-compare-image";
 import { ChevronsUpDown } from "lucide-react";
-import Image6 from "../../../../../public/Images/ProductsImages/Roofing/ImageCompare1.jpeg"
-import Image9 from "../../../../../public/Images/ProductsImages/Roofing/ImageCompare2.jpeg"
+
 
 interface ImageComparasionProps {
   vertical?: boolean;
+  Image1:  string;
+  Image2:  string;
 }
 
-const ImageComparasion = ({ vertical = false }: ImageComparasionProps) => {
+const ImageComparasion = ({ vertical = false, Image1, Image2 }: ImageComparasionProps) => {
   return (
     <div className="w-full max-w-[700px] h-[300px] sm:h-[400px] md:h-[500px] overflow-hidden">
     <ReactCompareImage
-      leftImage={Image6.src}
-      rightImage={Image9.src}
+      leftImage={Image1}
+      rightImage={Image2}
       hover={true}
       handle={
         <div className="w-8 h-8 bg-white rounded-full shadow-md flex items-center justify-center">

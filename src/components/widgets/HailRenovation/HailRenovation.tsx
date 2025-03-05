@@ -3,6 +3,8 @@ import HailRenovationForm from "@/components/widgets/HailRenovation/client/HailR
 import HailRenovationImage from "@/public/Images/HailRenovationImages/Image.jpeg";
 import { Mail, Phone } from "lucide-react";
 import Link from "next/link";
+import ImageBefore from "../../../../public/Images/HailRenovationImages/ImageBefores.jpeg"
+import ImageAfter from "../../../../public/Images/HailRenovationImages/ImageAfter.jpeg"
 
 const HailRenovationCO = () => {
   return (
@@ -21,7 +23,7 @@ const HailRenovationCO = () => {
         {/* Image Comparison Section */}
         <div className="max-w-3xl mx-auto relative h-[300px] sm:h-[400px] md:h-[500px] lg:h-[600px]">
           {/* Compare Image Div */}
-          <ImageComparasion vertical={false} />
+          <ImageComparasion vertical={false} Image1={ImageBefore.src} Image2={ImageAfter.src} />
         </div>
       </section>
 
