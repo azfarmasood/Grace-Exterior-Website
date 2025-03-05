@@ -72,7 +72,6 @@ import Image24 from "../../../public/Images/DynamicGalleryProductImages/image (2
 import Image25 from "../../../public/Images/DynamicGalleryProductImages/image (25).jpeg";
 import Image26 from "../../../public/Images/DynamicGalleryProductImages/image (26).jpeg";
 import Image28 from "../../../public/Images/DynamicGalleryProductImages/image (28).jpeg";
-import Image29 from "../../../public/Images/DynamicGalleryProductImages/image (29).jpeg";
 import Image30 from "../../../public/Images/DynamicGalleryProductImages/image (30).jpeg";
 import Image31 from "../../../public/Images/DynamicGalleryProductImages/image (31).jpeg";
 import Image33 from "../../../public/Images/DynamicGalleryProductImages/image (33).jpeg";
@@ -290,7 +289,7 @@ export const images: ImageGallerys[] = [
       },
       {
         id: 6,
-        image: Image29.src,
+        image: Image42.src,
         alt: "Image 6",
       },
       {
@@ -370,7 +369,7 @@ export const images: ImageGallerys[] = [
       },
       {
         id: 4,
-        image: Image29.src,
+        image: Image38.src,
         alt: "Image 4",
       },
       {
